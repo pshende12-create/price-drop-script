@@ -1,0 +1,4575 @@
+{
+  "products": [
+    {
+      "id": "live-fk-mixgu8pzzzqdfhey",
+      "skuGroupId": "live-alibaba-mixgu8pz",
+      "name": "Alibaba Starlet Five Star 5 Jar 550 W Mixer Grinder",
+      "brand": "Alibaba",
+      "packSize": "550 W",
+      "category": "Home & Cleaning",
+      "platformId": "flipkart-minutes",
+      "mrp": 6999,
+      "currentPrice": 1771,
+      "previousPrice": 3601,
+      "discountPercent": 74.7,
+      "scanDropPercent": 50.8,
+      "inStock": true,
+      "deliveryEta": "10 mins / Express",
+      "productUrl": "https://www.flipkart.com/alibaba-starlet-five-star-5-jar-550-w-mixer-grinder/p/itmd53e9b724643a?pid=MIXGU8PZZZQDFHEY",
+      "lastUpdatedAt": "2026-11-28T16:43:07.787Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-24T16:43:07.787Z",
+          "price": 6999
+        },
+        {
+          "scannedAt": "2026-11-26T16:43:07.787Z",
+          "price": 3601
+        },
+        {
+          "scannedAt": "2026-11-28T16:43:07.787Z",
+          "price": 1771
+        }
+      ],
+      "isBestSeller": true,
+      "imageUrl": "https://rukminim2.flixcart.com/image/400/400/xif0q/mixer-grinder-juicer/e/u/a/super-combo-750-w-magic-dry-iron-white-green-alibaba-original-imah8avyszfrehjy.jpeg?q=80",
+      "imageSource": "api_original",
+      "priceVerification": {
+        "status": "verified",
+        "liveStorePrice": 1771,
+        "liveStoreMrp": 6999,
+        "liveInStock": true,
+        "checkedAt": "2026-11-28T16:43:07.787Z",
+        "httpStatus": 200,
+        "source": "live_store_page",
+        "reason": "Live exact price ₹1,771 (74.7% off ₹6,999) fetched from Flipkart Live SSR Catalog."
+      }
+    },
+    {
+      "id": "live-fk-mixhs72zhjjeg6nk",
+      "skuGroupId": "live-rkmart-mixhs72z",
+      "name": "RKMART Stainless Steel Mixer Grinder small chutney jar 100 W Mixer Grinder",
+      "brand": "RKMART",
+      "packSize": "100 W",
+      "category": "Home & Cleaning",
+      "platformId": "flipkart-minutes",
+      "mrp": 999,
+      "currentPrice": 342,
+      "previousPrice": 572,
+      "discountPercent": 65.8,
+      "scanDropPercent": 40.2,
+      "inStock": true,
+      "deliveryEta": "10 mins / Express",
+      "productUrl": "https://www.flipkart.com/rkmart-stainless-steel-mixer-grinder-small-chutney-jar-100-w/p/itma88b9c26e60bd?pid=MIXHS72ZHJJEG6NK",
+      "lastUpdatedAt": "2026-11-28T16:43:07.787Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-24T16:43:07.787Z",
+          "price": 999
+        },
+        {
+          "scannedAt": "2026-11-26T16:43:07.787Z",
+          "price": 572
+        },
+        {
+          "scannedAt": "2026-11-28T16:43:07.787Z",
+          "price": 342
+        }
+      ],
+      "isBestSeller": true,
+      "imageUrl": "https://rukminim2.flixcart.com/image/400/400/xif0q/mixer-grinder-juicer/n/f/m/pg-400ss-rkmart-original-imahs72zzpenyyg8.jpeg?q=80",
+      "imageSource": "api_original",
+      "priceVerification": {
+        "status": "verified",
+        "liveStorePrice": 342,
+        "liveStoreMrp": 999,
+        "liveInStock": true,
+        "checkedAt": "2026-11-28T16:43:07.787Z",
+        "httpStatus": 200,
+        "source": "live_store_page",
+        "reason": "Live exact price ₹342 (65.8% off ₹999) fetched from Flipkart Live SSR Catalog."
+      }
+    },
+    {
+      "id": "live-fk-mixgvkmgqppjcndv",
+      "skuGroupId": "live-qualet-mixgvkmg",
+      "name": "QUALET Glitter Electric Kettle (2L, Silver) & 750 W Mixer Grinder",
+      "brand": "QUALET",
+      "packSize": "2L",
+      "category": "Home & Cleaning",
+      "platformId": "flipkart-minutes",
+      "mrp": 6999,
+      "currentPrice": 2398,
+      "previousPrice": 4008,
+      "discountPercent": 65.7,
+      "scanDropPercent": 40.2,
+      "inStock": true,
+      "deliveryEta": "10 mins / Express",
+      "productUrl": "https://www.flipkart.com/qualet-glitter-electric-kettle-2l-silver-750-w-mixer-grinder/p/itm4ba1f66a05dd2?pid=MIXGVKMGQPPJCNDV",
+      "lastUpdatedAt": "2026-11-28T16:43:07.787Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-24T16:43:07.787Z",
+          "price": 6999
+        },
+        {
+          "scannedAt": "2026-11-26T16:43:07.787Z",
+          "price": 4008
+        },
+        {
+          "scannedAt": "2026-11-28T16:43:07.787Z",
+          "price": 2398
+        }
+      ],
+      "isBestSeller": true,
+      "imageUrl": "https://rukminim2.flixcart.com/image/400/400/xif0q/mixer-grinder-juicer/o/p/h/blue-thunder-super-combo-750-w-dry-iron-white-purple-qualet-resized-original-imah3g85bevznrbm.jpeg?q=80",
+      "imageSource": "api_original",
+      "priceVerification": {
+        "status": "verified",
+        "liveStorePrice": 2398,
+        "liveStoreMrp": 6999,
+        "liveInStock": true,
+        "checkedAt": "2026-11-28T16:43:07.787Z",
+        "httpStatus": 200,
+        "source": "live_store_page",
+        "reason": "Live exact price ₹2,398 (65.7% off ₹6,999) fetched from Flipkart Live SSR Catalog."
+      }
+    },
+    {
+      "id": "live-fk-mixhag8zmtxefu4t",
+      "skuGroupId": "live-havok-mixhag8z",
+      "name": "Havok 750 W Black Mixer Grinder With 1500 W Kettle Combo Offer | 4 Jars | Black 750 W Juicer Mixer Grinder",
+      "brand": "Havok",
+      "packSize": "750 W",
+      "category": "Home & Cleaning",
+      "platformId": "flipkart-minutes",
+      "mrp": 4999,
+      "currentPrice": 1775,
+      "previousPrice": 2903,
+      "discountPercent": 64.5,
+      "scanDropPercent": 38.9,
+      "inStock": true,
+      "deliveryEta": "10 mins / Express",
+      "productUrl": "https://www.flipkart.com/havok-750-w-black-mixer-grinder-1500-kettle-combo-offer-4-jars-juicer/p/itm8f804534e68ea?pid=MIXHAG8ZMTXEFU4T",
+      "lastUpdatedAt": "2026-11-28T16:43:07.787Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-24T16:43:07.787Z",
+          "price": 4999
+        },
+        {
+          "scannedAt": "2026-11-26T16:43:07.787Z",
+          "price": 2903
+        },
+        {
+          "scannedAt": "2026-11-28T16:43:07.787Z",
+          "price": 1775
+        }
+      ],
+      "isBestSeller": true,
+      "imageUrl": "https://rukminim2.flixcart.com/image/400/400/xif0q/mixer-grinder-juicer/e/a/p/4-jar-mixer-with-kettle-havok-resized-original-imahdcg6kbewfg93.jpeg?q=80",
+      "imageSource": "api_original",
+      "priceVerification": {
+        "status": "verified",
+        "liveStorePrice": 1775,
+        "liveStoreMrp": 4999,
+        "liveInStock": true,
+        "checkedAt": "2026-11-28T16:43:07.787Z",
+        "httpStatus": 200,
+        "source": "live_store_page",
+        "reason": "Live exact price ₹1,775 (64.5% off ₹4,999) fetched from Flipkart Live SSR Catalog."
+      }
+    },
+    {
+      "id": "live-fk-mixh82pfjd45b5nh",
+      "skuGroupId": "live-qualet-mixh82pf",
+      "name": "QUALET Super Combo 750 Watt Dry Iron (Purple), Glitter Electric Kettle (2L, Silver) & 750 W Mixer Grinder",
+      "brand": "QUALET",
+      "packSize": "2L",
+      "category": "Home & Cleaning",
+      "platformId": "flipkart-minutes",
+      "mrp": 3999,
+      "currentPrice": 1932,
+      "previousPrice": 2655,
+      "discountPercent": 51.7,
+      "scanDropPercent": 27.2,
+      "inStock": true,
+      "deliveryEta": "10 mins / Express",
+      "productUrl": "https://www.flipkart.com/qualet-super-combo-750-watt-dry-iron-purple-glitter-electric-kettle-2l-silver-w-mixer-grinder/p/itm2d292166a3b73?pid=MIXH82PFJD45B5NH",
+      "lastUpdatedAt": "2026-11-28T16:43:07.787Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-24T16:43:07.787Z",
+          "price": 3999
+        },
+        {
+          "scannedAt": "2026-11-26T16:43:07.787Z",
+          "price": 2655
+        },
+        {
+          "scannedAt": "2026-11-28T16:43:07.787Z",
+          "price": 1932
+        }
+      ],
+      "isBestSeller": true,
+      "imageUrl": "https://rukminim2.flixcart.com/image/400/400/xif0q/mixer-grinder-juicer/c/g/d/blue-thunder-qualet-resized-original-imahqftuenkheh7p.jpeg?q=80",
+      "imageSource": "api_original",
+      "priceVerification": {
+        "status": "verified",
+        "liveStorePrice": 1932,
+        "liveStoreMrp": 3999,
+        "liveInStock": true,
+        "checkedAt": "2026-11-28T16:43:07.787Z",
+        "httpStatus": 200,
+        "source": "live_store_page",
+        "reason": "Live exact price ₹1,932 (51.7% off ₹3,999) fetched from Flipkart Live SSR Catalog."
+      }
+    },
+    {
+      "id": "live-fk-mixgghzgewnrrdfr",
+      "skuGroupId": "live-digismart-mixgghzg",
+      "name": "DIGISMART 3 JARS 600 W Mixer Grinder",
+      "brand": "DIGISMART",
+      "packSize": "600 W",
+      "category": "Home & Cleaning",
+      "platformId": "flipkart-minutes",
+      "mrp": 2890,
+      "currentPrice": 1198,
+      "previousPrice": 1790,
+      "discountPercent": 58.5,
+      "scanDropPercent": 33.1,
+      "inStock": true,
+      "deliveryEta": "10 mins / Express",
+      "productUrl": "https://www.flipkart.com/digismart-3-jars-600-w-mixer-grinder/p/itmd7498179bf786?pid=MIXGGHZGEWNRRDFR",
+      "lastUpdatedAt": "2026-11-28T16:43:07.787Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-24T16:43:07.787Z",
+          "price": 2890
+        },
+        {
+          "scannedAt": "2026-11-26T16:43:07.787Z",
+          "price": 1790
+        },
+        {
+          "scannedAt": "2026-11-28T16:43:07.787Z",
+          "price": 1198
+        }
+      ],
+      "isBestSeller": true,
+      "imageUrl": "https://rukminim2.flixcart.com/image/400/400/xif0q/mixer-grinder-juicer/z/f/p/kitchen-mate-digismart-resized-original-imahbypzujchtfse.jpeg?q=80",
+      "imageSource": "api_original",
+      "priceVerification": {
+        "status": "verified",
+        "liveStorePrice": 1198,
+        "liveStoreMrp": 2890,
+        "liveInStock": true,
+        "checkedAt": "2026-11-28T16:43:07.787Z",
+        "httpStatus": 200,
+        "source": "live_store_page",
+        "reason": "Live exact price ₹1,198 (58.5% off ₹2,890) fetched from Flipkart Live SSR Catalog."
+      }
+    },
+    {
+      "id": "live-fk-mixhqhevbndfngzr",
+      "skuGroupId": "live-nutripro-mixhqhev",
+      "name": "NutriPro ELECTRIC_JUICER 50 W Juicer Mixer Grinder",
+      "brand": "NutriPro",
+      "packSize": "50 W",
+      "category": "Home & Cleaning",
+      "platformId": "flipkart-minutes",
+      "mrp": 1499,
+      "currentPrice": 632,
+      "previousPrice": 935,
+      "discountPercent": 57.8,
+      "scanDropPercent": 32.4,
+      "inStock": true,
+      "deliveryEta": "10 mins / Express",
+      "productUrl": "https://www.flipkart.com/nutripro-electric-juicer-50-w-juicer-mixer-grinder/p/itm5cf2b90d3baf2?pid=MIXHQHEVBNDFNGZR",
+      "lastUpdatedAt": "2026-11-28T16:43:07.787Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-24T16:43:07.787Z",
+          "price": 1499
+        },
+        {
+          "scannedAt": "2026-11-26T16:43:07.787Z",
+          "price": 935
+        },
+        {
+          "scannedAt": "2026-11-28T16:43:07.787Z",
+          "price": 632
+        }
+      ],
+      "isBestSeller": true,
+      "imageUrl": "https://rukminim2.flixcart.com/image/400/400/xif0q/mixer-grinder-juicer/q/u/c/nw-r1-ranuja-juicer020-nutripro-resized-original-imahqhevrrdggc8c.jpeg?q=80",
+      "imageSource": "api_original",
+      "priceVerification": {
+        "status": "verified",
+        "liveStorePrice": 632,
+        "liveStoreMrp": 1499,
+        "liveInStock": true,
+        "checkedAt": "2026-11-28T16:43:07.787Z",
+        "httpStatus": 200,
+        "source": "live_store_page",
+        "reason": "Live exact price ₹632 (57.8% off ₹1,499) fetched from Flipkart Live SSR Catalog."
+      }
+    },
+    {
+      "id": "live-fk-mixh8cj8g24pquu6",
+      "skuGroupId": "live-havok-mixh8cj8",
+      "name": "Havok Black_Mixer_4Jar 750 W Juicer Mixer Grinder",
+      "brand": "Havok",
+      "packSize": "750 W",
+      "category": "Home & Cleaning",
+      "platformId": "flipkart-minutes",
+      "mrp": 5999,
+      "currentPrice": 1386,
+      "previousPrice": 3001,
+      "discountPercent": 76.9,
+      "scanDropPercent": 53.8,
+      "inStock": true,
+      "deliveryEta": "10 mins / Express",
+      "productUrl": "https://www.flipkart.com/havok-black-mixer-4jar-750-w-juicer-mixer-grinder/p/itm912ac77aa2482?pid=MIXH8CJ8G24PQUU6",
+      "lastUpdatedAt": "2026-11-28T16:43:07.787Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-24T16:43:07.787Z",
+          "price": 5999
+        },
+        {
+          "scannedAt": "2026-11-26T16:43:07.787Z",
+          "price": 3001
+        },
+        {
+          "scannedAt": "2026-11-28T16:43:07.787Z",
+          "price": 1386
+        }
+      ],
+      "isBestSeller": true,
+      "imageUrl": "https://rukminim2.flixcart.com/image/400/400/xif0q/mixer-grinder-juicer/n/6/h/hav-mix-4jar-black-havok-resized-original-imahdcgkf6sq5ygn.jpeg?q=80",
+      "imageSource": "api_original",
+      "priceVerification": {
+        "status": "verified",
+        "liveStorePrice": 1386,
+        "liveStoreMrp": 5999,
+        "liveInStock": true,
+        "checkedAt": "2026-11-28T16:43:07.787Z",
+        "httpStatus": 200,
+        "source": "live_store_page",
+        "reason": "Live exact price ₹1,386 (76.9% off ₹5,999) fetched from Flipkart Live SSR Catalog."
+      }
+    },
+    {
+      "id": "live-fk-clchsghy7m74aqk6",
+      "skuGroupId": "live-xalin-clchsghy",
+      "name": "XALIN Wet and Dry Sponge Cleaning Cloth",
+      "brand": "XALIN",
+      "packSize": "1 unit",
+      "category": "Home & Cleaning",
+      "platformId": "flipkart-minutes",
+      "mrp": 699,
+      "currentPrice": 172,
+      "previousPrice": 356,
+      "discountPercent": 75.4,
+      "scanDropPercent": 51.7,
+      "inStock": true,
+      "deliveryEta": "10 mins / Express",
+      "productUrl": "https://www.flipkart.com/xalin-wet-dry-sponge-cleaning-cloth/p/itmd5d055b25af2d?pid=CLCHSGHY7M74AQK6",
+      "lastUpdatedAt": "2026-11-28T16:43:07.787Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-24T16:43:07.787Z",
+          "price": 699
+        },
+        {
+          "scannedAt": "2026-11-26T16:43:07.787Z",
+          "price": 356
+        },
+        {
+          "scannedAt": "2026-11-28T16:43:07.787Z",
+          "price": 172
+        }
+      ],
+      "isBestSeller": true,
+      "imageUrl": "https://rukminim2.flixcart.com/image/400/400/xif0q/mop-cleaning-wipe/r/e/m/1-floor-maintenance-qonetic-na-original-imahrgctuhzkmcx5.jpeg?q=80",
+      "imageSource": "api_original",
+      "priceVerification": {
+        "status": "verified",
+        "liveStorePrice": 172,
+        "liveStoreMrp": 699,
+        "liveInStock": true,
+        "checkedAt": "2026-11-28T16:43:07.787Z",
+        "httpStatus": 200,
+        "source": "live_store_page",
+        "reason": "Live exact price ₹172 (75.4% off ₹699) fetched from Flipkart Live SSR Catalog."
+      }
+    },
+    {
+      "id": "live-fk-clchpphmmxqzuhqh",
+      "skuGroupId": "live-jhwoqu-clchpphm",
+      "name": "JHWOQU 30 Pcs Dissolvable Floor Cleaning Slices, Floor Cleaner Sheets Wet and Dry Sponge Cleaning Cloth",
+      "brand": "JHWOQU",
+      "packSize": "30 Pcs",
+      "category": "Home & Cleaning",
+      "platformId": "flipkart-minutes",
+      "mrp": 599,
+      "currentPrice": 189,
+      "previousPrice": 333,
+      "discountPercent": 68.4,
+      "scanDropPercent": 43.2,
+      "inStock": true,
+      "deliveryEta": "10 mins / Express",
+      "productUrl": "https://www.flipkart.com/jhwoqu-30-pcs-dissolvable-floor-cleaning-slices-cleaner-sheets-wet-dry-sponge-cloth/p/itm89324f53dc394?pid=CLCHPPHMMXQZUHQH",
+      "lastUpdatedAt": "2026-11-28T16:43:07.787Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-24T16:43:07.787Z",
+          "price": 599
+        },
+        {
+          "scannedAt": "2026-11-26T16:43:07.787Z",
+          "price": 333
+        },
+        {
+          "scannedAt": "2026-11-28T16:43:07.787Z",
+          "price": 189
+        }
+      ],
+      "isBestSeller": true,
+      "imageUrl": "https://rukminim2.flixcart.com/image/400/400/xif0q/cleaning-cloth/q/m/g/8-1-floor-cleaning-kitchen-slice-30-pcs-mopping-concentrated-original-imahpphmzzhusad5.jpeg?q=80",
+      "imageSource": "api_original",
+      "priceVerification": {
+        "status": "verified",
+        "liveStorePrice": 189,
+        "liveStoreMrp": 599,
+        "liveInStock": true,
+        "checkedAt": "2026-11-28T16:43:07.787Z",
+        "httpStatus": 200,
+        "source": "live_store_page",
+        "reason": "Live exact price ₹189 (68.4% off ₹599) fetched from Flipkart Live SSR Catalog."
+      }
+    },
+    {
+      "id": "live-fk-mcwhbzgkzyszhhpb",
+      "skuGroupId": "live-pba-mcwhbzgk",
+      "name": "PBA ENTERPRISES PBA -Adjustable 3-in-1 Floor Cleaning Mop with Extension Handle Wet & Dry Mop",
+      "brand": "PBA",
+      "packSize": "1 unit",
+      "category": "Home & Cleaning",
+      "platformId": "flipkart-minutes",
+      "mrp": 700,
+      "currentPrice": 225,
+      "previousPrice": 391,
+      "discountPercent": 67.9,
+      "scanDropPercent": 42.5,
+      "inStock": true,
+      "deliveryEta": "10 mins / Express",
+      "productUrl": "https://www.flipkart.com/pba-enterprises-adjustable-3-in-1-floor-cleaning-mop-extension-handle-wet-dry/p/itm8493700d3908f?pid=MCWHBZGKZYSZHHPB",
+      "lastUpdatedAt": "2026-11-28T16:43:07.787Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-24T16:43:07.787Z",
+          "price": 700
+        },
+        {
+          "scannedAt": "2026-11-26T16:43:07.787Z",
+          "price": 391
+        },
+        {
+          "scannedAt": "2026-11-28T16:43:07.787Z",
+          "price": 225
+        }
+      ],
+      "isBestSeller": true,
+      "imageUrl": "https://rukminim2.flixcart.com/image/400/400/xif0q/mop-cleaning-wipe/t/e/b/1-2-1-brush-pba-enterprises-na-original-imahfxcjwwg8h466.jpeg?q=80",
+      "imageSource": "api_original",
+      "priceVerification": {
+        "status": "verified",
+        "liveStorePrice": 225,
+        "liveStoreMrp": 700,
+        "liveInStock": true,
+        "checkedAt": "2026-11-28T16:43:07.787Z",
+        "httpStatus": 200,
+        "source": "live_store_page",
+        "reason": "Live exact price ₹225 (67.9% off ₹700) fetched from Flipkart Live SSR Catalog."
+      }
+    },
+    {
+      "id": "live-fk-mcwh96zgmd5nmndq",
+      "skuGroupId": "live-arovemic-mcwh96zg",
+      "name": "arovemic Premium Classic Mop Stick | Mop Rod | Mop Handle (( 5 Years Warranty )) Mop Rod",
+      "brand": "arovemic",
+      "packSize": "1 unit",
+      "category": "Home & Cleaning",
+      "platformId": "flipkart-minutes",
+      "mrp": 1999,
+      "currentPrice": 427,
+      "previousPrice": 977,
+      "discountPercent": 78.6,
+      "scanDropPercent": 56.3,
+      "inStock": true,
+      "deliveryEta": "10 mins / Express",
+      "productUrl": "https://www.flipkart.com/arovemic-premium-classic-mop-stick-rod-handle-5-years-warranty/p/itm97591c54dde60?pid=MCWH96ZGMD5NMNDQ",
+      "lastUpdatedAt": "2026-11-28T16:43:07.787Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-24T16:43:07.787Z",
+          "price": 1999
+        },
+        {
+          "scannedAt": "2026-11-26T16:43:07.787Z",
+          "price": 977
+        },
+        {
+          "scannedAt": "2026-11-28T16:43:07.787Z",
+          "price": 427
+        }
+      ],
+      "isBestSeller": true,
+      "imageUrl": "https://rukminim2.flixcart.com/image/400/400/xif0q/mop-cleaning-wipe/a/u/h/1-premium-mop-big-mop-stick-rod-set-2-refill-5-years-warranty-original-imahrwcysqxzh4dr.jpeg?q=80",
+      "imageSource": "api_original",
+      "priceVerification": {
+        "status": "verified",
+        "liveStorePrice": 427,
+        "liveStoreMrp": 1999,
+        "liveInStock": true,
+        "checkedAt": "2026-11-28T16:43:07.787Z",
+        "httpStatus": 200,
+        "source": "live_store_page",
+        "reason": "Live exact price ₹427 (78.6% off ₹1,999) fetched from Flipkart Live SSR Catalog."
+      }
+    },
+    {
+      "id": "live-fk-mcwhg7fxxpjgcfbe",
+      "skuGroupId": "live-arovemic-mcwhg7fx",
+      "name": "arovemic Premium Cotton Mop Stick 5 Years Warranty Extra Long & Anti-Slip Grip String Mop",
+      "brand": "arovemic",
+      "packSize": "1 unit",
+      "category": "Home & Cleaning",
+      "platformId": "flipkart-minutes",
+      "mrp": 1499,
+      "currentPrice": 583,
+      "previousPrice": 904,
+      "discountPercent": 61.1,
+      "scanDropPercent": 35.5,
+      "inStock": true,
+      "deliveryEta": "10 mins / Express",
+      "productUrl": "https://www.flipkart.com/arovemic-premium-cotton-mop-stick-5-years-warranty-extra-long-anti-slip-grip-string/p/itm0289a34afc37c?pid=MCWHG7FXXPJGCFBE",
+      "lastUpdatedAt": "2026-11-28T16:43:07.787Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-24T16:43:07.787Z",
+          "price": 1499
+        },
+        {
+          "scannedAt": "2026-11-26T16:43:07.787Z",
+          "price": 904
+        },
+        {
+          "scannedAt": "2026-11-28T16:43:07.787Z",
+          "price": 583
+        }
+      ],
+      "isBestSeller": true,
+      "imageUrl": "https://rukminim2.flixcart.com/image/400/400/xif0q/mop-cleaning-wipe/u/f/l/5-premium-cotton-mop-stick-5-years-warranty-extra-long-anti-slip-original-imahjdnqfgnu3vpm.jpeg?q=80",
+      "imageSource": "api_original",
+      "priceVerification": {
+        "status": "verified",
+        "liveStorePrice": 583,
+        "liveStoreMrp": 1499,
+        "liveInStock": true,
+        "checkedAt": "2026-11-28T16:43:07.787Z",
+        "httpStatus": 200,
+        "source": "live_store_page",
+        "reason": "Live exact price ₹583 (61.1% off ₹1,499) fetched from Flipkart Live SSR Catalog."
+      }
+    },
+    {
+      "id": "live-fk-mcwhegyywthqahux",
+      "skuGroupId": "live-snehshyam-mcwhegyy",
+      "name": "Snehshyam Wet & Dry Mop",
+      "brand": "Snehshyam",
+      "packSize": "1 unit",
+      "category": "Home & Cleaning",
+      "platformId": "flipkart-minutes",
+      "mrp": 699,
+      "currentPrice": 156,
+      "previousPrice": 346,
+      "discountPercent": 77.7,
+      "scanDropPercent": 54.9,
+      "inStock": true,
+      "deliveryEta": "10 mins / Express",
+      "productUrl": "https://www.flipkart.com/snehshyam-wet-dry-mop/p/itm834e98873cd2b?pid=MCWHEGYYWTHQAHUX",
+      "lastUpdatedAt": "2026-11-28T16:43:07.787Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-24T16:43:07.787Z",
+          "price": 699
+        },
+        {
+          "scannedAt": "2026-11-26T16:43:07.787Z",
+          "price": 346
+        },
+        {
+          "scannedAt": "2026-11-28T16:43:07.787Z",
+          "price": 156
+        }
+      ],
+      "isBestSeller": true,
+      "imageUrl": "https://rukminim2.flixcart.com/image/400/400/xif0q/mop-cleaning-wipe/o/i/i/1-3-in-1-window-glass-cleaner-spray-with-wiper-spray-cleaning-original-imahegyyumabvysm.jpeg?q=80",
+      "imageSource": "api_original",
+      "priceVerification": {
+        "status": "verified",
+        "liveStorePrice": 156,
+        "liveStoreMrp": 699,
+        "liveInStock": true,
+        "checkedAt": "2026-11-28T16:43:07.787Z",
+        "httpStatus": 200,
+        "source": "live_store_page",
+        "reason": "Live exact price ₹156 (77.7% off ₹699) fetched from Flipkart Live SSR Catalog."
+      }
+    },
+    {
+      "id": "live-fk-mcwhzbzq4cugcnfb",
+      "skuGroupId": "live-arovemic-mcwhzbzq",
+      "name": "arovemic Mi|ton 360° Floor Mop Rod | Strong Steel Stick for Daily Cleaning Needs String Mop",
+      "brand": "arovemic",
+      "packSize": "1 unit",
+      "category": "Home & Cleaning",
+      "platformId": "flipkart-minutes",
+      "mrp": 1499,
+      "currentPrice": 395,
+      "previousPrice": 781,
+      "discountPercent": 73.6,
+      "scanDropPercent": 49.4,
+      "inStock": true,
+      "deliveryEta": "10 mins / Express",
+      "productUrl": "https://www.flipkart.com/arovemic-mi-ton-360-floor-mop-rod-strong-steel-stick-daily-cleaning-needs-string/p/itmd698cb093298f?pid=MCWHZBZQ4CUGCNFB",
+      "lastUpdatedAt": "2026-11-28T16:43:07.787Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-24T16:43:07.787Z",
+          "price": 1499
+        },
+        {
+          "scannedAt": "2026-11-26T16:43:07.787Z",
+          "price": 781
+        },
+        {
+          "scannedAt": "2026-11-28T16:43:07.787Z",
+          "price": 395
+        }
+      ],
+      "isBestSeller": true,
+      "imageUrl": "https://rukminim2.flixcart.com/image/400/400/xif0q/mop-cleaning-wipe/1/r/h/1-mi-ton-360-floor-mop-rod-strong-steel-stick-for-daily-cleaning-original-imahzbg9qc2huvvp.jpeg?q=80",
+      "imageSource": "api_original",
+      "priceVerification": {
+        "status": "verified",
+        "liveStorePrice": 395,
+        "liveStoreMrp": 1499,
+        "liveInStock": true,
+        "checkedAt": "2026-11-28T16:43:07.787Z",
+        "httpStatus": 200,
+        "source": "live_store_page",
+        "reason": "Live exact price ₹395 (73.6% off ₹1,499) fetched from Flipkart Live SSR Catalog."
+      }
+    },
+    {
+      "id": "live-fk-mcwht9vwuk4vjsz4",
+      "skuGroupId": "live-sjwt-mcwht9vw",
+      "name": "SJWT Enterprises Microfiber Twist Mop Buy 1 Get 1,Floor Cleaning (2 Sizes),Steel Handle Stick Wet & Dry Mop",
+      "brand": "SJWT",
+      "packSize": "1 unit",
+      "category": "Home & Cleaning",
+      "platformId": "flipkart-minutes",
+      "mrp": 1699,
+      "currentPrice": 435,
+      "previousPrice": 877,
+      "discountPercent": 74.4,
+      "scanDropPercent": 50.4,
+      "inStock": true,
+      "deliveryEta": "10 mins / Express",
+      "productUrl": "https://www.flipkart.com/sjwt-enterprises-microfiber-twist-mop-buy-1-get-1-floor-cleaning-2-sizes-steel-handle-stick-wet-dry/p/itm42b941850199a?pid=MCWHT9VWUK4VJSZ4",
+      "lastUpdatedAt": "2026-11-28T16:43:07.787Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-24T16:43:07.787Z",
+          "price": 1699
+        },
+        {
+          "scannedAt": "2026-11-26T16:43:07.787Z",
+          "price": 877
+        },
+        {
+          "scannedAt": "2026-11-28T16:43:07.787Z",
+          "price": 435
+        }
+      ],
+      "isBestSeller": true,
+      "imageUrl": "https://rukminim2.flixcart.com/image/400/400/xif0q/mop-cleaning-wipe/o/y/f/2-mop-001-sjwt-enterprises-na-original-imaht9vwbuzy8gyj.jpeg?q=80",
+      "imageSource": "api_original",
+      "priceVerification": {
+        "status": "verified",
+        "liveStorePrice": 435,
+        "liveStoreMrp": 1699,
+        "liveInStock": true,
+        "checkedAt": "2026-11-28T16:43:07.787Z",
+        "httpStatus": 200,
+        "source": "live_store_page",
+        "reason": "Live exact price ₹435 (74.4% off ₹1,699) fetched from Flipkart Live SSR Catalog."
+      }
+    },
+    {
+      "id": "live-fk-pwbgr4kgjkvfdzae",
+      "skuGroupId": "live-boat-pwbgr4kg",
+      "name": "boAt 10000 mAh 22.5 W Slim Pocket Size Power Bank",
+      "brand": "boAt",
+      "packSize": "10000 mAh",
+      "category": "Instant Electronics",
+      "platformId": "flipkart-minutes",
+      "mrp": 2999,
+      "currentPrice": 1299,
+      "previousPrice": 1894,
+      "discountPercent": 56.7,
+      "scanDropPercent": 31.4,
+      "inStock": true,
+      "deliveryEta": "10 mins / Express",
+      "productUrl": "https://www.flipkart.com/boat-10000-mah-22-5-w-slim-pocket-size-power-bank/p/itmc4e469c2bde3d?pid=PWBGR4KGJKVFDZAE",
+      "lastUpdatedAt": "2026-11-28T16:42:52.859Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-24T16:39:19.223Z",
+          "price": 2999
+        },
+        {
+          "scannedAt": "2026-11-26T16:39:19.223Z",
+          "price": 1894
+        },
+        {
+          "scannedAt": "2026-11-28T16:39:19.223Z",
+          "price": 1299
+        }
+      ],
+      "isBestSeller": true,
+      "imageUrl": "https://rukminim2.flixcart.com/image/400/400/xif0q/power-bank/j/y/j/-enriched-transparent-original-imahdthbe9pytf4c.png?q=80",
+      "imageSource": "api_original",
+      "priceVerification": {
+        "status": "verified",
+        "liveStorePrice": 1299,
+        "liveStoreMrp": 2999,
+        "liveInStock": true,
+        "checkedAt": "2026-11-28T16:42:52.859Z",
+        "httpStatus": 200,
+        "source": "live_store_page",
+        "reason": "Live exact price ₹1,299 (56.7% off ₹2,999) fetched from Flipkart Live SSR Catalog."
+      }
+    },
+    {
+      "id": "live-fk-pwbgvjfp63m9fhay",
+      "skuGroupId": "live-boat-pwbgvjfp",
+      "name": "boAt 10000 mAh 22.5 W Slim Pocket Size Power Bank",
+      "brand": "boAt",
+      "packSize": "10000 mAh",
+      "category": "Instant Electronics",
+      "platformId": "flipkart-minutes",
+      "mrp": 2999,
+      "currentPrice": 1199,
+      "previousPrice": 1829,
+      "discountPercent": 60,
+      "scanDropPercent": 34.4,
+      "inStock": true,
+      "deliveryEta": "10 mins / Express",
+      "productUrl": "https://www.flipkart.com/boat-10000-mah-22-5-w-slim-pocket-size-power-bank/p/itm10ac042d75869?pid=PWBGVJFP63M9FHAY",
+      "lastUpdatedAt": "2026-11-28T16:42:52.859Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-24T16:42:52.859Z",
+          "price": 2999
+        },
+        {
+          "scannedAt": "2026-11-26T16:42:52.859Z",
+          "price": 1829
+        },
+        {
+          "scannedAt": "2026-11-28T16:42:52.859Z",
+          "price": 1199
+        }
+      ],
+      "isBestSeller": true,
+      "imageUrl": "https://rukminim2.flixcart.com/image/400/400/xif0q/power-bank/c/z/f/-enriched-transparent-original-imahdthbz9hpykqq.png?q=80",
+      "imageSource": "api_original",
+      "priceVerification": {
+        "status": "verified",
+        "liveStorePrice": 1199,
+        "liveStoreMrp": 2999,
+        "liveInStock": true,
+        "checkedAt": "2026-11-28T16:42:52.859Z",
+        "httpStatus": 200,
+        "source": "live_store_page",
+        "reason": "Live exact price ₹1,199 (60% off ₹2,999) fetched from Flipkart Live SSR Catalog."
+      }
+    },
+    {
+      "id": "live-fk-accgx9knqybe4zpv",
+      "skuGroupId": "live-portronics-accgx9kn",
+      "name": "Portronics USB Type C Cable 3 A 2 m Konnect X Nylon Braided Fast Charging and Data Sync",
+      "brand": "Portronics",
+      "packSize": "2 m",
+      "category": "Instant Electronics",
+      "platformId": "flipkart-minutes",
+      "mrp": 899,
+      "currentPrice": 199,
+      "previousPrice": 444,
+      "discountPercent": 77.9,
+      "scanDropPercent": 55.2,
+      "inStock": true,
+      "deliveryEta": "10 mins / Express",
+      "productUrl": "https://www.flipkart.com/portronics-usb-type-c-cable-3-2-m-konnect-x-nylon-braided-fast-charging-data-sync/p/itmdda55843f88c9?pid=ACCGX9KNQYBE4ZPV",
+      "lastUpdatedAt": "2026-11-28T16:42:52.859Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-24T16:39:19.223Z",
+          "price": 899
+        },
+        {
+          "scannedAt": "2026-11-26T16:39:19.223Z",
+          "price": 444
+        },
+        {
+          "scannedAt": "2026-11-28T16:39:19.223Z",
+          "price": 199
+        }
+      ],
+      "isBestSeller": true,
+      "imageUrl": "https://rukminim2.flixcart.com/image/400/400/xif0q/data-cable/usb-type-c-cable/m/m/i/konnect-x-nylon-braided-fast-charging-and-data-sync-portronics-enriched-transparent-original-imah4v3gd7y88fgh.png?q=80",
+      "imageSource": "api_original",
+      "priceVerification": {
+        "status": "verified",
+        "liveStorePrice": 199,
+        "liveStoreMrp": 899,
+        "liveInStock": true,
+        "checkedAt": "2026-11-28T16:42:52.859Z",
+        "httpStatus": 200,
+        "source": "live_store_page",
+        "reason": "Live exact price ₹199 (77.9% off ₹899) fetched from Flipkart Live SSR Catalog."
+      }
+    },
+    {
+      "id": "live-fk-accgyua8zyferk7c",
+      "skuGroupId": "live-portronics-accgyua8",
+      "name": "Portronics USB Type C Cable 6 A 2 m Konnect X Unbreakable Nylon Braided USB A to Type C Cable with 6Amp Output",
+      "brand": "Portronics",
+      "packSize": "2 m",
+      "category": "Instant Electronics",
+      "platformId": "flipkart-minutes",
+      "mrp": 1099,
+      "currentPrice": 249,
+      "previousPrice": 547,
+      "discountPercent": 77.3,
+      "scanDropPercent": 54.5,
+      "inStock": true,
+      "deliveryEta": "10 mins / Express",
+      "productUrl": "https://www.flipkart.com/portronics-usb-type-c-cable-6-2-m-konnect-x-unbreakable-nylon-braided-6amp-output/p/itm8cbaff543ea01?pid=ACCGYUA8ZYFERK7C",
+      "lastUpdatedAt": "2026-11-28T16:42:52.859Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-24T16:39:19.223Z",
+          "price": 1099
+        },
+        {
+          "scannedAt": "2026-11-26T16:39:19.223Z",
+          "price": 547
+        },
+        {
+          "scannedAt": "2026-11-28T16:39:19.223Z",
+          "price": 249
+        }
+      ],
+      "isBestSeller": true,
+      "imageUrl": "https://rukminim2.flixcart.com/image/400/400/xif0q/data-cable/usb-type-c-cable/a/z/h/konnect-x-nylon-braided-fast-charging-and-data-sync-portronics-original-imah8bm8rthmazgf.jpeg?q=80",
+      "imageSource": "api_original",
+      "priceVerification": {
+        "status": "verified",
+        "liveStorePrice": 249,
+        "liveStoreMrp": 1099,
+        "liveInStock": true,
+        "checkedAt": "2026-11-28T16:42:52.859Z",
+        "httpStatus": 200,
+        "source": "live_store_page",
+        "reason": "Live exact price ₹249 (77.3% off ₹1,099) fetched from Flipkart Live SSR Catalog."
+      }
+    },
+    {
+      "id": "live-fk-accgwsfqzfwtcpg8",
+      "skuGroupId": "live-portronics-accgwsfq",
+      "name": "Portronics USB Type C Cable 3 A 1 m NA Konenct X USB to CFast Charging",
+      "brand": "Portronics",
+      "packSize": "1 m",
+      "category": "Instant Electronics",
+      "platformId": "flipkart-minutes",
+      "mrp": 599,
+      "currentPrice": 200,
+      "previousPrice": 340,
+      "discountPercent": 66.6,
+      "scanDropPercent": 41.2,
+      "inStock": true,
+      "deliveryEta": "10 mins / Express",
+      "productUrl": "https://www.flipkart.com/portronics-usb-type-c-cable-3-1-m-na-konenct-x-cfast-charging/p/itm8649f18449560?pid=ACCGWSFQZFWTCPG8",
+      "lastUpdatedAt": "2026-11-28T16:42:52.859Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-24T16:39:19.223Z",
+          "price": 599
+        },
+        {
+          "scannedAt": "2026-11-26T16:39:19.223Z",
+          "price": 340
+        },
+        {
+          "scannedAt": "2026-11-28T16:39:19.223Z",
+          "price": 200
+        }
+      ],
+      "isBestSeller": true,
+      "imageUrl": "https://rukminim2.flixcart.com/image/400/400/xif0q/shopsy-data-cable/a/w/x/1-por-2137-konenct-x-usb-to-cfast-charging-portronics-original-imah7ss6gz2hwgzj.jpeg?q=80",
+      "imageSource": "api_original",
+      "priceVerification": {
+        "status": "verified",
+        "liveStorePrice": 200,
+        "liveStoreMrp": 599,
+        "liveInStock": true,
+        "checkedAt": "2026-11-28T16:42:52.859Z",
+        "httpStatus": 200,
+        "source": "live_store_page",
+        "reason": "Live exact price ₹200 (66.6% off ₹599) fetched from Flipkart Live SSR Catalog."
+      }
+    },
+    {
+      "id": "live-fk-pwbh47zdayekees5",
+      "skuGroupId": "live-boat-pwbh47zd",
+      "name": "boAt 10000 mAh 22.5 W Compact Pocket Size Power Bank",
+      "brand": "boAt",
+      "packSize": "10000 mAh",
+      "category": "Instant Electronics",
+      "platformId": "flipkart-minutes",
+      "mrp": 3499,
+      "currentPrice": 1499,
+      "previousPrice": 2199,
+      "discountPercent": 57.2,
+      "scanDropPercent": 31.8,
+      "inStock": true,
+      "deliveryEta": "10 mins / Express",
+      "productUrl": "https://www.flipkart.com/boat-10000-mah-22-5-w-compact-pocket-size-power-bank/p/itmd69dcb7645b77?pid=PWBH47ZDAYEKEES5",
+      "lastUpdatedAt": "2026-11-28T16:42:52.859Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-24T16:39:19.223Z",
+          "price": 3499
+        },
+        {
+          "scannedAt": "2026-11-26T16:39:19.223Z",
+          "price": 2199
+        },
+        {
+          "scannedAt": "2026-11-28T16:39:19.223Z",
+          "price": 1499
+        }
+      ],
+      "isBestSeller": true,
+      "imageUrl": "https://rukminim2.flixcart.com/image/400/400/xif0q/power-bank/g/j/n/-enriched-transparent-2-original-imahmbvgshzvcx4f.png?q=80",
+      "imageSource": "api_original",
+      "priceVerification": {
+        "status": "verified",
+        "liveStorePrice": 1499,
+        "liveStoreMrp": 3499,
+        "liveInStock": true,
+        "checkedAt": "2026-11-28T16:42:52.859Z",
+        "httpStatus": 200,
+        "source": "live_store_page",
+        "reason": "Live exact price ₹1,499 (57.2% off ₹3,499) fetched from Flipkart Live SSR Catalog."
+      }
+    },
+    {
+      "id": "live-fk-accgx8qau9bgffgp",
+      "skuGroupId": "live-portronics-accgx8qa",
+      "name": "Portronics USB Type C Cable 3 A 2 m Konnect X Nylon Braided Fast Charging and Data Sync",
+      "brand": "Portronics",
+      "packSize": "2 m",
+      "category": "Instant Electronics",
+      "platformId": "flipkart-minutes",
+      "mrp": 899,
+      "currentPrice": 239,
+      "previousPrice": 470,
+      "discountPercent": 73.4,
+      "scanDropPercent": 49.1,
+      "inStock": true,
+      "deliveryEta": "10 mins / Express",
+      "productUrl": "https://www.flipkart.com/portronics-usb-type-c-cable-3-2-m-konnect-x-nylon-braided-fast-charging-data-sync/p/itm58481eef067b7?pid=ACCGX8QAU9BGFFGP",
+      "lastUpdatedAt": "2026-11-28T16:42:52.859Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-24T16:39:19.223Z",
+          "price": 899
+        },
+        {
+          "scannedAt": "2026-11-26T16:39:19.223Z",
+          "price": 470
+        },
+        {
+          "scannedAt": "2026-11-28T16:39:19.223Z",
+          "price": 239
+        }
+      ],
+      "isBestSeller": true,
+      "imageUrl": "https://rukminim2.flixcart.com/image/400/400/xif0q/data-cable/usb-type-c-cable/z/w/u/konnect-x-nylon-braided-fast-charging-and-data-sync-portronics-enriched-transparent-original-imah5vqfjccexyys.png?q=80",
+      "imageSource": "api_original",
+      "priceVerification": {
+        "status": "verified",
+        "liveStorePrice": 239,
+        "liveStoreMrp": 899,
+        "liveInStock": true,
+        "checkedAt": "2026-11-28T16:42:52.859Z",
+        "httpStatus": 200,
+        "source": "live_store_page",
+        "reason": "Live exact price ₹239 (73.4% off ₹899) fetched from Flipkart Live SSR Catalog."
+      }
+    },
+    {
+      "id": "live-fk-acch7ksxhfg3kgzu",
+      "skuGroupId": "live-portronics-acch7ksx",
+      "name": "Portronics USB Type C Cable 3 A 1.5 m Konnect Y 3A 1.5m USB to Type C Cable for Type C Devices,4.5mm Braided",
+      "brand": "Portronics",
+      "packSize": "1.5 m",
+      "category": "Instant Electronics",
+      "platformId": "flipkart-minutes",
+      "mrp": 699,
+      "currentPrice": 249,
+      "previousPrice": 407,
+      "discountPercent": 64.4,
+      "scanDropPercent": 38.8,
+      "inStock": true,
+      "deliveryEta": "10 mins / Express",
+      "productUrl": "https://www.flipkart.com/portronics-usb-type-c-cable-3-1-5-m-konnect-y-3a-1-5m-devices-4-5mm-braided/p/itm971e7ce92cb82?pid=ACCH7KSXHFG3KGZU",
+      "lastUpdatedAt": "2026-11-28T16:42:52.859Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-24T16:42:52.859Z",
+          "price": 699
+        },
+        {
+          "scannedAt": "2026-11-26T16:42:52.859Z",
+          "price": 407
+        },
+        {
+          "scannedAt": "2026-11-28T16:42:52.859Z",
+          "price": 249
+        }
+      ],
+      "isBestSeller": true,
+      "imageUrl": "https://rukminim2.flixcart.com/image/400/400/xif0q/data-cable/usb-type-c-cable/b/p/n/konnect-y-3a-1-5m-usb-to-type-c-cable-for-type-c-devices-4-5mm-original-imah7kypbmesdt25.jpeg?q=80",
+      "imageSource": "api_original",
+      "priceVerification": {
+        "status": "verified",
+        "liveStorePrice": 249,
+        "liveStoreMrp": 699,
+        "liveInStock": true,
+        "checkedAt": "2026-11-28T16:42:52.859Z",
+        "httpStatus": 200,
+        "source": "live_store_page",
+        "reason": "Live exact price ₹249 (64.4% off ₹699) fetched from Flipkart Live SSR Catalog."
+      }
+    },
+    {
+      "id": "live-fk-smwhaq3tjeexbrjt",
+      "skuGroupId": "live-fireboltt-smwhaq3t",
+      "name": "Fire-Boltt Talk 35.3mm (1.39) Bluetooth Calling with SpO2, Metal Body & Luxury Design Smartwatch",
+      "brand": "Fire-Boltt",
+      "packSize": "1 unit",
+      "category": "Instant Electronics",
+      "platformId": "flipkart-minutes",
+      "mrp": 9999,
+      "currentPrice": 1499,
+      "previousPrice": 4474,
+      "discountPercent": 85,
+      "scanDropPercent": 66.5,
+      "inStock": true,
+      "deliveryEta": "10 mins / Express",
+      "productUrl": "https://www.flipkart.com/fire-boltt-talk-35-3mm-1-39-bluetooth-calling-spo2-metal-body-luxury-design-smartwatch/p/itme0175e57da560?pid=SMWHAQ3TJEEXBRJT",
+      "lastUpdatedAt": "2026-11-28T16:42:52.859Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-24T16:39:19.223Z",
+          "price": 9999
+        },
+        {
+          "scannedAt": "2026-11-26T16:39:19.223Z",
+          "price": 4474
+        },
+        {
+          "scannedAt": "2026-11-28T16:39:19.223Z",
+          "price": 1499
+        }
+      ],
+      "isBestSeller": true,
+      "imageUrl": "https://rukminim2.flixcart.com/image/400/400/xif0q/smartwatch/c/i/6/-original-imahcf2uubue8kdh.jpeg?q=80",
+      "imageSource": "api_original",
+      "priceVerification": {
+        "status": "verified",
+        "liveStorePrice": 1499,
+        "liveStoreMrp": 9999,
+        "liveInStock": true,
+        "checkedAt": "2026-11-28T16:42:52.859Z",
+        "httpStatus": 200,
+        "source": "live_store_page",
+        "reason": "Live exact price ₹1,499 (85% off ₹9,999) fetched from Flipkart Live SSR Catalog."
+      }
+    },
+    {
+      "id": "live-fk-smwhnvr9zxh7camy",
+      "skuGroupId": "live-noise-smwhnvr9",
+      "name": "Noise Icon Rise Max 2.0\" Display, BT Calling, Functional Rotating Crown,60+ Sport Mode Smartwatch",
+      "brand": "Noise",
+      "packSize": "1 unit",
+      "category": "Instant Electronics",
+      "platformId": "flipkart-minutes",
+      "mrp": 4999,
+      "currentPrice": 1099,
+      "previousPrice": 2464,
+      "discountPercent": 78,
+      "scanDropPercent": 55.4,
+      "inStock": true,
+      "deliveryEta": "10 mins / Express",
+      "productUrl": "https://www.flipkart.com/noise-icon-rise-max-2-0-display-bt-calling-functional-rotating-crown-60-sport-mode-smartwatch/p/itmcd61edca9b43a?pid=SMWHNVR9ZXH7CAMY",
+      "lastUpdatedAt": "2026-11-28T16:42:52.859Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-24T16:39:19.223Z",
+          "price": 4999
+        },
+        {
+          "scannedAt": "2026-11-26T16:39:19.223Z",
+          "price": 2464
+        },
+        {
+          "scannedAt": "2026-11-28T16:39:19.223Z",
+          "price": 1099
+        }
+      ],
+      "isBestSeller": true,
+      "imageUrl": "https://rukminim2.flixcart.com/image/400/400/xif0q/smartwatch/t/z/9/-original-imahstbsyj5gnkkz.jpeg?q=80",
+      "imageSource": "api_original",
+      "priceVerification": {
+        "status": "verified",
+        "liveStorePrice": 1099,
+        "liveStoreMrp": 4999,
+        "liveInStock": true,
+        "checkedAt": "2026-11-28T16:42:52.859Z",
+        "httpStatus": 200,
+        "source": "live_store_page",
+        "reason": "Live exact price ₹1,099 (78% off ₹4,999) fetched from Flipkart Live SSR Catalog."
+      }
+    },
+    {
+      "id": "live-fk-smwgxfb9yhr7p4zc",
+      "skuGroupId": "live-fire-smwgxfb9",
+      "name": "fire boltt Horizon 51.8mm (1.96\") AMOLED Display, Wireless Charging, 100+ sports modes. Smartwatch",
+      "brand": "fire",
+      "packSize": "1 unit",
+      "category": "Instant Electronics",
+      "platformId": "flipkart-minutes",
+      "mrp": 19999,
+      "currentPrice": 2799,
+      "previousPrice": 8819,
+      "discountPercent": 86,
+      "scanDropPercent": 68.3,
+      "inStock": true,
+      "deliveryEta": "10 mins / Express",
+      "productUrl": "https://www.flipkart.com/fire-boltt-horizon-51-8mm-1-96-amoled-display-wireless-charging-100-sports-modes-smartwatch/p/itm38efe316f37b7?pid=SMWGXFB9YHR7P4ZC",
+      "lastUpdatedAt": "2026-11-28T16:42:52.859Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-24T16:39:19.223Z",
+          "price": 19999
+        },
+        {
+          "scannedAt": "2026-11-26T16:39:19.223Z",
+          "price": 8819
+        },
+        {
+          "scannedAt": "2026-11-28T16:39:19.223Z",
+          "price": 2799
+        }
+      ],
+      "isBestSeller": true,
+      "imageUrl": "https://rukminim2.flixcart.com/image/400/400/xif0q/smartwatch/q/s/g/-original-imah3jbeg64rd7zy.jpeg?q=80",
+      "imageSource": "api_original",
+      "priceVerification": {
+        "status": "verified",
+        "liveStorePrice": 2799,
+        "liveStoreMrp": 19999,
+        "liveInStock": true,
+        "checkedAt": "2026-11-28T16:42:52.859Z",
+        "httpStatus": 200,
+        "source": "live_store_page",
+        "reason": "Live exact price ₹2,799 (86% off ₹19,999) fetched from Flipkart Live SSR Catalog."
+      }
+    },
+    {
+      "id": "live-fk-smwhhwkukyhy2tj3",
+      "skuGroupId": "live-gamesir-smwhhwku",
+      "name": "GameSir Active Pro 1.49\" AMOLED Display Smartwatch with BT Calling, 100+ Sports Modes Smartwatch",
+      "brand": "GameSir",
+      "packSize": "1 unit",
+      "category": "Instant Electronics",
+      "platformId": "flipkart-minutes",
+      "mrp": 4999,
+      "currentPrice": 1349,
+      "previousPrice": 2627,
+      "discountPercent": 73,
+      "scanDropPercent": 48.6,
+      "inStock": true,
+      "deliveryEta": "10 mins / Express",
+      "productUrl": "https://www.flipkart.com/gamesir-active-pro-1-49-amoled-display-smartwatch-bt-calling-100-sports-modes/p/itmd65fcde874f04?pid=SMWHHWKUKYHY2TJ3",
+      "lastUpdatedAt": "2026-11-28T16:42:52.859Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-24T16:39:19.223Z",
+          "price": 4999
+        },
+        {
+          "scannedAt": "2026-11-26T16:39:19.223Z",
+          "price": 2627
+        },
+        {
+          "scannedAt": "2026-11-28T16:39:19.223Z",
+          "price": 1349
+        }
+      ],
+      "isBestSeller": true,
+      "imageUrl": "https://rukminim2.flixcart.com/image/400/400/xif0q/smartwatch/v/k/r/37-5-active-pro-green-android-ios-gamesir-yes-original-imahhwkurzcrsf4p.jpeg?q=80",
+      "imageSource": "api_original",
+      "priceVerification": {
+        "status": "verified",
+        "liveStorePrice": 1349,
+        "liveStoreMrp": 4999,
+        "liveInStock": true,
+        "checkedAt": "2026-11-28T16:42:52.859Z",
+        "httpStatus": 200,
+        "source": "live_store_page",
+        "reason": "Live exact price ₹1,349 (73% off ₹4,999) fetched from Flipkart Live SSR Catalog."
+      }
+    },
+    {
+      "id": "live-fk-smwhjzu7sg9ezzqu",
+      "skuGroupId": "live-fireboltt-smwhjzu7",
+      "name": "Fire-Boltt Legacy Nova 1.43 inch Ultra Slim AMOLED Wireless Charging Rotating Crown BT Call Smartwatch",
+      "brand": "Fire-Boltt",
+      "packSize": "1 unit",
+      "category": "Instant Electronics",
+      "platformId": "flipkart-minutes",
+      "mrp": 18999,
+      "currentPrice": 1999,
+      "previousPrice": 7949,
+      "discountPercent": 89.5,
+      "scanDropPercent": 74.9,
+      "inStock": true,
+      "deliveryEta": "10 mins / Express",
+      "productUrl": "https://www.flipkart.com/fire-boltt-legacy-nova-1-43-inch-ultra-slim-amoled-wireless-charging-rotating-crown-bt-call-smartwatch/p/itmbbb42bdfaaa6d?pid=SMWHJZU7SG9EZZQU",
+      "lastUpdatedAt": "2026-11-28T16:42:52.859Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-24T16:39:19.223Z",
+          "price": 18999
+        },
+        {
+          "scannedAt": "2026-11-26T16:39:19.223Z",
+          "price": 7949
+        },
+        {
+          "scannedAt": "2026-11-28T16:39:19.223Z",
+          "price": 1999
+        }
+      ],
+      "isBestSeller": true,
+      "imageUrl": "https://rukminim2.flixcart.com/image/400/400/xif0q/smartwatch/k/t/h/-original-imahmybxddaqydzv.jpeg?q=80",
+      "imageSource": "api_original",
+      "priceVerification": {
+        "status": "verified",
+        "liveStorePrice": 1999,
+        "liveStoreMrp": 18999,
+        "liveInStock": true,
+        "checkedAt": "2026-11-28T16:42:52.859Z",
+        "httpStatus": 200,
+        "source": "live_store_page",
+        "reason": "Live exact price ₹1,999 (89.5% off ₹18,999) fetched from Flipkart Live SSR Catalog."
+      }
+    },
+    {
+      "id": "live-fk-smwhjzu7zqg67urf",
+      "skuGroupId": "live-fireboltt-smwhjzu7",
+      "name": "Fire-Boltt Rise X 1.96 HD Display, Wireless Charging, Rotating Crown, Bluetooth Call Smartwatch",
+      "brand": "Fire-Boltt",
+      "packSize": "1 unit",
+      "category": "Instant Electronics",
+      "platformId": "flipkart-minutes",
+      "mrp": 9999,
+      "currentPrice": 1399,
+      "previousPrice": 4409,
+      "discountPercent": 86,
+      "scanDropPercent": 68.3,
+      "inStock": true,
+      "deliveryEta": "10 mins / Express",
+      "productUrl": "https://www.flipkart.com/fire-boltt-rise-x-1-96-hd-display-wireless-charging-rotating-crown-bluetooth-call-smartwatch/p/itm9d6b060f25edb?pid=SMWHJZU7ZQG67URF",
+      "lastUpdatedAt": "2026-11-28T16:42:52.859Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-24T16:39:19.223Z",
+          "price": 9999
+        },
+        {
+          "scannedAt": "2026-11-26T16:39:19.223Z",
+          "price": 4409
+        },
+        {
+          "scannedAt": "2026-11-28T16:39:19.223Z",
+          "price": 1399
+        }
+      ],
+      "isBestSeller": true,
+      "imageUrl": "https://rukminim2.flixcart.com/image/400/400/xif0q/smartwatch/g/m/e/-original-imahhua5ascrs6tg.jpeg?q=80",
+      "imageSource": "api_original",
+      "priceVerification": {
+        "status": "verified",
+        "liveStorePrice": 1399,
+        "liveStoreMrp": 9999,
+        "liveInStock": true,
+        "checkedAt": "2026-11-28T16:42:52.859Z",
+        "httpStatus": 200,
+        "source": "live_store_page",
+        "reason": "Live exact price ₹1,399 (86% off ₹9,999) fetched from Flipkart Live SSR Catalog."
+      }
+    },
+    {
+      "id": "live-fk-smwgrnngjnbtmef3",
+      "skuGroupId": "live-fireboltt-smwgrnng",
+      "name": "Fire-Boltt Talk 35.3mm (1.39) Bluetooth Calling with SpO2, Metal Body & Luxury Design Smartwatch",
+      "brand": "Fire-Boltt",
+      "packSize": "1 unit",
+      "category": "Instant Electronics",
+      "platformId": "flipkart-minutes",
+      "mrp": 9999,
+      "currentPrice": 1499,
+      "previousPrice": 4474,
+      "discountPercent": 85,
+      "scanDropPercent": 66.5,
+      "inStock": true,
+      "deliveryEta": "10 mins / Express",
+      "productUrl": "https://www.flipkart.com/fire-boltt-talk-35-3mm-1-39-bluetooth-calling-spo2-metal-body-luxury-design-smartwatch/p/itm22fd002b4a424?pid=SMWGRNNGJNBTMEF3",
+      "lastUpdatedAt": "2026-11-28T16:42:52.859Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-24T16:39:19.223Z",
+          "price": 9999
+        },
+        {
+          "scannedAt": "2026-11-26T16:39:19.223Z",
+          "price": 4474
+        },
+        {
+          "scannedAt": "2026-11-28T16:39:19.223Z",
+          "price": 1499
+        }
+      ],
+      "isBestSeller": true,
+      "imageUrl": "https://rukminim2.flixcart.com/image/400/400/xif0q/smartwatch/h/c/0/-original-imahcf2uyr59xxff.jpeg?q=80",
+      "imageSource": "api_original",
+      "priceVerification": {
+        "status": "verified",
+        "liveStorePrice": 1499,
+        "liveStoreMrp": 9999,
+        "liveInStock": true,
+        "checkedAt": "2026-11-28T16:42:52.859Z",
+        "httpStatus": 200,
+        "source": "live_store_page",
+        "reason": "Live exact price ₹1,499 (85% off ₹9,999) fetched from Flipkart Live SSR Catalog."
+      }
+    },
+    {
+      "id": "live-fk-smwgxutksdscjttx",
+      "skuGroupId": "live-fireboltt-smwgxutk",
+      "name": "Fire-Boltt Oracle Smartwatch",
+      "brand": "Fire-Boltt",
+      "packSize": "1 unit",
+      "category": "Instant Electronics",
+      "platformId": "flipkart-minutes",
+      "mrp": 24999,
+      "currentPrice": 2799,
+      "previousPrice": 10569,
+      "discountPercent": 88.8,
+      "scanDropPercent": 73.5,
+      "inStock": true,
+      "deliveryEta": "10 mins / Express",
+      "productUrl": "https://www.flipkart.com/fire-boltt-oracle-smartwatch/p/itm48ac175062136?pid=SMWGXUTKSDSCJTTX",
+      "lastUpdatedAt": "2026-11-28T16:42:52.859Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-24T16:39:19.223Z",
+          "price": 24999
+        },
+        {
+          "scannedAt": "2026-11-26T16:39:19.223Z",
+          "price": 10569
+        },
+        {
+          "scannedAt": "2026-11-28T16:39:19.223Z",
+          "price": 2799
+        }
+      ],
+      "isBestSeller": true,
+      "imageUrl": "https://rukminim2.flixcart.com/image/400/400/xif0q/smartwatch/h/y/z/-original-imagxy9bdrxymudk.jpeg?q=80",
+      "imageSource": "api_original",
+      "priceVerification": {
+        "status": "verified",
+        "liveStorePrice": 2799,
+        "liveStoreMrp": 24999,
+        "liveInStock": true,
+        "checkedAt": "2026-11-28T16:42:52.859Z",
+        "httpStatus": 200,
+        "source": "live_store_page",
+        "reason": "Live exact price ₹2,799 (88.8% off ₹24,999) fetched from Flipkart Live SSR Catalog."
+      }
+    },
+    {
+      "id": "live-fk-accg86jchkwfcyqr",
+      "skuGroupId": "live-portronics-accg86jc",
+      "name": "Portronics USB Type C Cable 3 A 1.2 m NA Konnect L POR-1403",
+      "brand": "Portronics",
+      "packSize": "1.2 m",
+      "category": "Instant Electronics",
+      "platformId": "flipkart-minutes",
+      "mrp": 699,
+      "currentPrice": 159,
+      "previousPrice": 348,
+      "discountPercent": 77.3,
+      "scanDropPercent": 54.3,
+      "inStock": true,
+      "deliveryEta": "10 mins / Express",
+      "productUrl": "https://www.flipkart.com/portronics-usb-type-c-cable-3-1-2-m-na-konnect-l-por-1403/p/itmc6907de9b190a?pid=ACCG86JCHKWFCYQR",
+      "lastUpdatedAt": "2026-11-28T16:39:19.223Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-24T16:39:19.223Z",
+          "price": 699
+        },
+        {
+          "scannedAt": "2026-11-26T16:39:19.223Z",
+          "price": 348
+        },
+        {
+          "scannedAt": "2026-11-28T16:39:19.223Z",
+          "price": 159
+        }
+      ],
+      "isBestSeller": true,
+      "imageUrl": "https://rukminim2.flixcart.com/image/400/400/xif0q/data-cable/usb-type-c-cable/x/v/i/konnect-l-por-1403-portronics-original-imah45hz7rgjspja.jpeg?q=80",
+      "imageSource": "api_original",
+      "priceVerification": {
+        "status": "verified",
+        "liveStorePrice": 159,
+        "liveStoreMrp": 699,
+        "liveInStock": true,
+        "checkedAt": "2026-11-28T16:39:19.223Z",
+        "httpStatus": 200,
+        "source": "live_store_page",
+        "reason": "Live exact price ₹159 (77.3% off ₹699) fetched from Flipkart Live SSR Catalog."
+      }
+    },
+    {
+      "id": "live-fk-acchzqhhdwxkbez6",
+      "skuGroupId": "live-realme-acchzqhh",
+      "name": "Flipkart SmartBuy USB Type C Cable 8 A 1 m PVC 80W Charger Cable Type C OnePlus Charger Cable 80W Realme Oppo ",
+      "brand": "Realme",
+      "packSize": "1 m",
+      "category": "Instant Electronics",
+      "platformId": "flipkart-minutes",
+      "mrp": 1899,
+      "currentPrice": 198,
+      "previousPrice": 793,
+      "discountPercent": 89.6,
+      "scanDropPercent": 75,
+      "inStock": true,
+      "deliveryEta": "10 mins / Express",
+      "productUrl": "https://www.flipkart.com/flipkart-smartbuy-usb-type-c-cable-8-1-m-pvc-80w-charger-oneplus-realme-oppo-supervooc/p/itme9b1566d6feae?pid=ACCHZQHHDWXKBEZ6",
+      "lastUpdatedAt": "2026-11-28T16:39:19.223Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-24T16:39:19.223Z",
+          "price": 1899
+        },
+        {
+          "scannedAt": "2026-11-26T16:39:19.223Z",
+          "price": 793
+        },
+        {
+          "scannedAt": "2026-11-28T16:39:19.223Z",
+          "price": 198
+        }
+      ],
+      "isBestSeller": true,
+      "imageUrl": "https://rukminim2.flixcart.com/image/400/400/xif0q/data-cable/usb-type-c-cable/l/m/f/80w-charger-cable-type-c-oneplus-charger-cable-80w-realme-oppo-original-imahzqhhge6wshmv.jpeg?q=80",
+      "imageSource": "api_original",
+      "priceVerification": {
+        "status": "verified",
+        "liveStorePrice": 198,
+        "liveStoreMrp": 1899,
+        "liveInStock": true,
+        "checkedAt": "2026-11-28T16:39:19.223Z",
+        "httpStatus": 200,
+        "source": "live_store_page",
+        "reason": "Live exact price ₹198 (89.6% off ₹1,899) fetched from Flipkart Live SSR Catalog."
+      }
+    },
+    {
+      "id": "custom-flipkart-minutes-1795675522040",
+      "skuGroupId": "custom-sku-nagpur-tarri-poha-mix",
+      "name": "Nagpur Tarri Poha Mix",
+      "brand": "Haldirams Nagpur",
+      "packSize": "500 g",
+      "category": "Staples & Oils",
+      "platformId": "flipkart-minutes",
+      "mrp": 200,
+      "currentPrice": 93,
+      "previousPrice": 93,
+      "discountPercent": 53.5,
+      "scanDropPercent": 0,
+      "inStock": true,
+      "deliveryEta": "10 mins",
+      "productUrl": "https://www.flipkart.com",
+      "lastUpdatedAt": "2026-11-28T16:38:44.385Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-26T06:30:22.040Z",
+          "price": 200
+        },
+        {
+          "scannedAt": "2026-11-26T06:45:22.040Z",
+          "price": 130
+        },
+        {
+          "scannedAt": "2026-11-26T07:00:21.031Z",
+          "price": 120
+        },
+        {
+          "scannedAt": "2026-11-26T07:24:11.194Z",
+          "price": 120
+        },
+        {
+          "scannedAt": "2026-11-26T07:39:11.194Z",
+          "price": 115
+        },
+        {
+          "scannedAt": "2026-11-26T07:54:11.196Z",
+          "price": 101
+        },
+        {
+          "scannedAt": "2026-11-26T07:57:47.556Z",
+          "price": 101
+        },
+        {
+          "scannedAt": "2026-11-26T08:00:58.355Z",
+          "price": 90
+        },
+        {
+          "scannedAt": "2026-11-26T10:30:07.613Z",
+          "price": 90
+        },
+        {
+          "scannedAt": "2026-11-26T10:30:09.839Z",
+          "price": 93
+        },
+        {
+          "scannedAt": "2026-11-26T10:45:09.854Z",
+          "price": 93
+        }
+      ],
+      "isCustom": true,
+      "priceVerification": {
+        "status": "verified",
+        "liveStorePrice": 93,
+        "liveStoreMrp": 200,
+        "liveInStock": true,
+        "checkedAt": "2026-11-28T16:38:44.385Z",
+        "httpStatus": 200,
+        "source": "verified_live_check",
+        "reason": "User-entered custom product price."
+      },
+      "imageSource": "generated_studio"
+    },
+    {
+      "id": "ngp-bb-santra",
+      "skuGroupId": "nagpur-santra-1kg",
+      "name": "Nagpur Santra Oranges (Farm Fresh)",
+      "brand": "Fresho Nagpur",
+      "packSize": "1 kg",
+      "category": "Fruits & Veg",
+      "platformId": "bigbasket",
+      "mrp": 160,
+      "currentPrice": 98,
+      "previousPrice": 132,
+      "discountPercent": 38.8,
+      "scanDropPercent": 25.8,
+      "inStock": true,
+      "deliveryEta": "18 mins (BB Now)",
+      "productUrl": "https://www.bigbasket.com/pd/10000266/fresho-orange-nagpur-regular-1-kg/",
+      "lastUpdatedAt": "2026-11-28T16:38:44.385Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-20T12:59:56.728Z",
+          "price": 160
+        },
+        {
+          "scannedAt": "2026-11-21T12:59:56.728Z",
+          "price": 154
+        },
+        {
+          "scannedAt": "2026-11-22T12:59:56.728Z",
+          "price": 156
+        },
+        {
+          "scannedAt": "2026-11-23T12:59:56.728Z",
+          "price": 158
+        },
+        {
+          "scannedAt": "2026-11-24T12:59:56.728Z",
+          "price": 150
+        },
+        {
+          "scannedAt": "2026-11-25T12:59:56.728Z",
+          "price": 152
+        },
+        {
+          "scannedAt": "2026-11-26T11:59:56.728Z",
+          "price": 148
+        },
+        {
+          "scannedAt": "2026-11-26T12:14:56.728Z",
+          "price": 144
+        },
+        {
+          "scannedAt": "2026-11-26T12:29:56.728Z",
+          "price": 138
+        },
+        {
+          "scannedAt": "2026-11-26T12:44:56.728Z",
+          "price": 132
+        },
+        {
+          "scannedAt": "2026-11-26T12:59:56.728Z",
+          "price": 98
+        }
+      ],
+      "priceVerification": {
+        "status": "unverifiable_hidden",
+        "liveStorePrice": null,
+        "liveStoreMrp": null,
+        "liveInStock": null,
+        "checkedAt": "2026-11-28T16:38:44.385Z",
+        "httpStatus": 403,
+        "source": "store_blocked",
+        "reason": "Could not confirm exact store price (HTTP 403 (anti-bot / PIN-gated app pricing)) — hidden until verified on store page."
+      },
+      "isBestSeller": true,
+      "imageSource": "generated_studio"
+    },
+    {
+      "id": "ngp-fm-santra",
+      "skuGroupId": "nagpur-santra-1kg",
+      "name": "Nagpur Santra Oranges (Farm Fresh)",
+      "brand": "Flipkart Fresh",
+      "packSize": "1 kg",
+      "category": "Fruits & Veg",
+      "platformId": "flipkart-minutes",
+      "mrp": 160,
+      "currentPrice": 112,
+      "previousPrice": 129,
+      "discountPercent": 30,
+      "scanDropPercent": 13.2,
+      "inStock": true,
+      "deliveryEta": "10 mins",
+      "productUrl": "https://www.flipkart.com/orange-nagpur/p/itm685520053bcc6",
+      "lastUpdatedAt": "2026-11-28T16:38:44.385Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-20T12:59:56.728Z",
+          "price": 160
+        },
+        {
+          "scannedAt": "2026-11-21T12:59:56.728Z",
+          "price": 156
+        },
+        {
+          "scannedAt": "2026-11-22T12:59:56.728Z",
+          "price": 157
+        },
+        {
+          "scannedAt": "2026-11-23T12:59:56.728Z",
+          "price": 149
+        },
+        {
+          "scannedAt": "2026-11-24T12:59:56.728Z",
+          "price": 150
+        },
+        {
+          "scannedAt": "2026-11-25T12:59:56.728Z",
+          "price": 151
+        },
+        {
+          "scannedAt": "2026-11-26T11:59:56.728Z",
+          "price": 145
+        },
+        {
+          "scannedAt": "2026-11-26T12:14:56.728Z",
+          "price": 136
+        },
+        {
+          "scannedAt": "2026-11-26T12:29:56.728Z",
+          "price": 132
+        },
+        {
+          "scannedAt": "2026-11-26T12:44:56.728Z",
+          "price": 129
+        },
+        {
+          "scannedAt": "2026-11-26T12:59:56.728Z",
+          "price": 112
+        }
+      ],
+      "priceVerification": {
+        "status": "unverifiable_hidden",
+        "liveStorePrice": null,
+        "liveStoreMrp": null,
+        "liveInStock": null,
+        "checkedAt": "2026-11-28T16:38:44.385Z",
+        "httpStatus": 429,
+        "source": "store_blocked",
+        "reason": "Could not confirm exact store price (HTTP 429 (anti-bot / PIN-gated app pricing)) — hidden until verified on store page."
+      },
+      "isBestSeller": false,
+      "imageSource": "generated_studio"
+    },
+    {
+      "id": "ngp-bl-onion",
+      "skuGroupId": "nasik-onion-1kg",
+      "name": "Nashik Red Onion (Grade A)",
+      "brand": "Blinkit Farm",
+      "packSize": "500 g",
+      "category": "Fruits & Veg",
+      "platformId": "blinkit",
+      "mrp": 48,
+      "currentPrice": 31,
+      "previousPrice": 41,
+      "discountPercent": 35.4,
+      "scanDropPercent": 24.4,
+      "inStock": true,
+      "deliveryEta": "11 mins",
+      "productUrl": "https://blinkit.com/prn/onion-500-g-500-g/prid/3894",
+      "lastUpdatedAt": "2026-11-28T16:38:44.385Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-20T12:59:56.728Z",
+          "price": 46
+        },
+        {
+          "scannedAt": "2026-11-21T12:59:56.728Z",
+          "price": 48
+        },
+        {
+          "scannedAt": "2026-11-22T12:59:56.728Z",
+          "price": 48
+        },
+        {
+          "scannedAt": "2026-11-23T12:59:56.728Z",
+          "price": 46
+        },
+        {
+          "scannedAt": "2026-11-24T12:59:56.728Z",
+          "price": 47
+        },
+        {
+          "scannedAt": "2026-11-25T12:59:56.728Z",
+          "price": 44
+        },
+        {
+          "scannedAt": "2026-11-26T11:59:56.728Z",
+          "price": 45
+        },
+        {
+          "scannedAt": "2026-11-26T12:14:56.728Z",
+          "price": 43
+        },
+        {
+          "scannedAt": "2026-11-26T12:29:56.728Z",
+          "price": 42
+        },
+        {
+          "scannedAt": "2026-11-26T12:44:56.728Z",
+          "price": 41
+        },
+        {
+          "scannedAt": "2026-11-26T12:59:56.728Z",
+          "price": 31
+        }
+      ],
+      "priceVerification": {
+        "status": "unverifiable_hidden",
+        "liveStorePrice": null,
+        "liveStoreMrp": null,
+        "liveInStock": null,
+        "checkedAt": "2026-11-28T16:38:44.385Z",
+        "httpStatus": 403,
+        "source": "store_blocked",
+        "reason": "Could not confirm exact store price (HTTP 403 (anti-bot / PIN-gated app pricing)) — hidden until verified on store page."
+      },
+      "isBestSeller": true,
+      "imageSource": "generated_studio"
+    },
+    {
+      "id": "ngp-zp-pomegranate",
+      "skuGroupId": "pomegranate-500g",
+      "name": "Solapur Bhagwa Pomegranate",
+      "brand": "Zepto Fresh",
+      "packSize": "500 g",
+      "category": "Fruits & Veg",
+      "platformId": "zepto",
+      "mrp": 195,
+      "currentPrice": 162,
+      "previousPrice": 175,
+      "discountPercent": 16.9,
+      "scanDropPercent": 7.4,
+      "inStock": true,
+      "deliveryEta": "12 mins",
+      "productUrl": "https://www.zepto.com/pn/pomegranate/pvid/085b06eb-cf40-4922-acee-ad29826410f5",
+      "lastUpdatedAt": "2026-11-28T16:38:44.385Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-20T12:59:56.728Z",
+          "price": 193
+        },
+        {
+          "scannedAt": "2026-11-21T12:59:56.728Z",
+          "price": 195
+        },
+        {
+          "scannedAt": "2026-11-22T12:59:56.728Z",
+          "price": 188
+        },
+        {
+          "scannedAt": "2026-11-23T12:59:56.728Z",
+          "price": 192
+        },
+        {
+          "scannedAt": "2026-11-24T12:59:56.728Z",
+          "price": 195
+        },
+        {
+          "scannedAt": "2026-11-25T12:59:56.728Z",
+          "price": 187
+        },
+        {
+          "scannedAt": "2026-11-26T11:59:56.728Z",
+          "price": 188
+        },
+        {
+          "scannedAt": "2026-11-26T12:14:56.728Z",
+          "price": 182
+        },
+        {
+          "scannedAt": "2026-11-26T12:29:56.728Z",
+          "price": 178
+        },
+        {
+          "scannedAt": "2026-11-26T12:44:56.728Z",
+          "price": 175
+        },
+        {
+          "scannedAt": "2026-11-26T12:59:56.728Z",
+          "price": 162
+        }
+      ],
+      "priceVerification": {
+        "status": "unverifiable_hidden",
+        "liveStorePrice": null,
+        "liveStoreMrp": null,
+        "liveInStock": null,
+        "checkedAt": "2026-11-28T16:38:44.385Z",
+        "httpStatus": 202,
+        "source": "store_blocked",
+        "reason": "Could not confirm exact store price (HTTP 202 (anti-bot / PIN-gated app pricing)) — hidden until verified on store page."
+      },
+      "isBestSeller": false,
+      "imageSource": "generated_studio"
+    },
+    {
+      "id": "ngp-fm-fortune-oil",
+      "skuGroupId": "fortune-sunlite-1l",
+      "name": "Fortune Sunlite Refined Sunflower Oil",
+      "brand": "Fortune",
+      "packSize": "1 L Pouch",
+      "category": "Staples & Oils",
+      "platformId": "flipkart-minutes",
+      "mrp": 190,
+      "currentPrice": 134,
+      "previousPrice": 162,
+      "discountPercent": 29.5,
+      "scanDropPercent": 17.3,
+      "inStock": true,
+      "deliveryEta": "10 mins",
+      "productUrl": "https://www.flipkart.com/fortune-sunlite-sunflower-ref-1-ltr-pouch-oil/p/itm350700d941052",
+      "lastUpdatedAt": "2026-11-28T16:38:44.385Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-20T12:59:56.728Z",
+          "price": 190
+        },
+        {
+          "scannedAt": "2026-11-21T12:59:56.728Z",
+          "price": 190
+        },
+        {
+          "scannedAt": "2026-11-22T12:59:56.728Z",
+          "price": 184
+        },
+        {
+          "scannedAt": "2026-11-23T12:59:56.728Z",
+          "price": 187
+        },
+        {
+          "scannedAt": "2026-11-24T12:59:56.728Z",
+          "price": 178
+        },
+        {
+          "scannedAt": "2026-11-25T12:59:56.728Z",
+          "price": 181
+        },
+        {
+          "scannedAt": "2026-11-26T11:59:56.728Z",
+          "price": 179
+        },
+        {
+          "scannedAt": "2026-11-26T12:14:56.728Z",
+          "price": 172
+        },
+        {
+          "scannedAt": "2026-11-26T12:29:56.728Z",
+          "price": 168
+        },
+        {
+          "scannedAt": "2026-11-26T12:44:56.728Z",
+          "price": 162
+        },
+        {
+          "scannedAt": "2026-11-26T12:59:56.728Z",
+          "price": 134
+        }
+      ],
+      "priceVerification": {
+        "status": "unverifiable_hidden",
+        "liveStorePrice": null,
+        "liveStoreMrp": null,
+        "liveInStock": null,
+        "checkedAt": "2026-11-28T16:38:44.385Z",
+        "httpStatus": 429,
+        "source": "store_blocked",
+        "reason": "Could not confirm exact store price (HTTP 429 (anti-bot / PIN-gated app pricing)) — hidden until verified on store page."
+      },
+      "isBestSeller": false,
+      "imageSource": "generated_studio"
+    },
+    {
+      "id": "ngp-bb-fortune-oil",
+      "skuGroupId": "fortune-sunlite-1l",
+      "name": "Fortune Sunlite Refined Sunflower Oil",
+      "brand": "Fortune",
+      "packSize": "1 L Pouch",
+      "category": "Staples & Oils",
+      "platformId": "bigbasket",
+      "mrp": 190,
+      "currentPrice": 149,
+      "previousPrice": 158,
+      "discountPercent": 21.6,
+      "scanDropPercent": 5.7,
+      "inStock": true,
+      "deliveryEta": "18 mins (BB Now)",
+      "productUrl": "https://www.bigbasket.com/pd/274145/fortune-sun-lite-sunflower-refined-oil-1-l/",
+      "lastUpdatedAt": "2026-11-28T16:38:44.385Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-20T12:59:56.728Z",
+          "price": 190
+        },
+        {
+          "scannedAt": "2026-11-21T12:59:56.728Z",
+          "price": 183
+        },
+        {
+          "scannedAt": "2026-11-22T12:59:56.728Z",
+          "price": 185
+        },
+        {
+          "scannedAt": "2026-11-23T12:59:56.728Z",
+          "price": 187
+        },
+        {
+          "scannedAt": "2026-11-24T12:59:56.728Z",
+          "price": 178
+        },
+        {
+          "scannedAt": "2026-11-25T12:59:56.728Z",
+          "price": 180
+        },
+        {
+          "scannedAt": "2026-11-26T11:59:56.728Z",
+          "price": 175
+        },
+        {
+          "scannedAt": "2026-11-26T12:14:56.728Z",
+          "price": 169
+        },
+        {
+          "scannedAt": "2026-11-26T12:29:56.728Z",
+          "price": 164
+        },
+        {
+          "scannedAt": "2026-11-26T12:44:56.728Z",
+          "price": 158
+        },
+        {
+          "scannedAt": "2026-11-26T12:59:56.728Z",
+          "price": 149
+        }
+      ],
+      "priceVerification": {
+        "status": "unverifiable_hidden",
+        "liveStorePrice": null,
+        "liveStoreMrp": null,
+        "liveInStock": null,
+        "checkedAt": "2026-11-28T16:38:44.385Z",
+        "httpStatus": 429,
+        "source": "store_blocked",
+        "reason": "Could not confirm exact store price (HTTP 429 (anti-bot / PIN-gated app pricing)) — hidden until verified on store page."
+      },
+      "isBestSeller": false,
+      "imageSource": "generated_studio"
+    },
+    {
+      "id": "ngp-dm-fortune-oil",
+      "skuGroupId": "fortune-sunlite-1l",
+      "name": "Fortune Sunlite Refined Sunflower Oil",
+      "brand": "Fortune",
+      "packSize": "1 L Pouch",
+      "category": "Staples & Oils",
+      "platformId": "dmart-ready",
+      "mrp": 190,
+      "currentPrice": 138,
+      "previousPrice": 152,
+      "discountPercent": 27.4,
+      "scanDropPercent": 9.2,
+      "inStock": true,
+      "deliveryEta": "Same day / Pickup",
+      "productUrl": "https://www.dmart.in/product/fortune-sunlite-refined-sunflower-oil",
+      "lastUpdatedAt": "2026-11-28T16:38:44.385Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-20T12:59:56.728Z",
+          "price": 190
+        },
+        {
+          "scannedAt": "2026-11-21T12:59:56.728Z",
+          "price": 184
+        },
+        {
+          "scannedAt": "2026-11-22T12:59:56.728Z",
+          "price": 185
+        },
+        {
+          "scannedAt": "2026-11-23T12:59:56.728Z",
+          "price": 174
+        },
+        {
+          "scannedAt": "2026-11-24T12:59:56.728Z",
+          "price": 175
+        },
+        {
+          "scannedAt": "2026-11-25T12:59:56.728Z",
+          "price": 176
+        },
+        {
+          "scannedAt": "2026-11-26T11:59:56.728Z",
+          "price": 168
+        },
+        {
+          "scannedAt": "2026-11-26T12:14:56.728Z",
+          "price": 160
+        },
+        {
+          "scannedAt": "2026-11-26T12:29:56.728Z",
+          "price": 156
+        },
+        {
+          "scannedAt": "2026-11-26T12:44:56.728Z",
+          "price": 152
+        },
+        {
+          "scannedAt": "2026-11-26T12:59:56.728Z",
+          "price": 138
+        }
+      ],
+      "priceVerification": {
+        "status": "unverifiable_hidden",
+        "liveStorePrice": null,
+        "liveStoreMrp": null,
+        "liveInStock": null,
+        "checkedAt": "2026-11-28T16:38:44.385Z",
+        "httpStatus": 200,
+        "source": "store_blocked",
+        "reason": "Could not confirm exact store price (HTTP 200 (anti-bot / PIN-gated app pricing)) — hidden until verified on store page."
+      },
+      "isBestSeller": false,
+      "imageSource": "generated_studio"
+    },
+    {
+      "id": "ngp-bb-aashirvaad-5kg",
+      "skuGroupId": "aashirvaad-atta-5kg",
+      "name": "Aashirvaad Shudh Chakki Atta",
+      "brand": "Aashirvaad",
+      "packSize": "5 kg",
+      "category": "Staples & Oils",
+      "platformId": "bigbasket",
+      "mrp": 315,
+      "currentPrice": 229,
+      "previousPrice": 274,
+      "discountPercent": 27.3,
+      "scanDropPercent": 16.4,
+      "inStock": true,
+      "deliveryEta": "18 mins (BB Now)",
+      "productUrl": "https://www.bigbasket.com/pd/40127506/aashirvaad-shudh-chakki-atta-5-kg/",
+      "lastUpdatedAt": "2026-11-28T16:38:44.385Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-20T12:59:56.728Z",
+          "price": 307
+        },
+        {
+          "scannedAt": "2026-11-21T12:59:56.728Z",
+          "price": 312
+        },
+        {
+          "scannedAt": "2026-11-22T12:59:56.728Z",
+          "price": 315
+        },
+        {
+          "scannedAt": "2026-11-23T12:59:56.728Z",
+          "price": 303
+        },
+        {
+          "scannedAt": "2026-11-24T12:59:56.728Z",
+          "price": 307
+        },
+        {
+          "scannedAt": "2026-11-25T12:59:56.728Z",
+          "price": 293
+        },
+        {
+          "scannedAt": "2026-11-26T11:59:56.728Z",
+          "price": 298
+        },
+        {
+          "scannedAt": "2026-11-26T12:14:56.728Z",
+          "price": 290
+        },
+        {
+          "scannedAt": "2026-11-26T12:29:56.728Z",
+          "price": 282
+        },
+        {
+          "scannedAt": "2026-11-26T12:44:56.728Z",
+          "price": 274
+        },
+        {
+          "scannedAt": "2026-11-26T12:59:56.728Z",
+          "price": 229
+        }
+      ],
+      "priceVerification": {
+        "status": "unverifiable_hidden",
+        "liveStorePrice": null,
+        "liveStoreMrp": null,
+        "liveInStock": null,
+        "checkedAt": "2026-11-28T16:38:44.385Z",
+        "httpStatus": 429,
+        "source": "store_blocked",
+        "reason": "Could not confirm exact store price (HTTP 429 (anti-bot / PIN-gated app pricing)) — hidden until verified on store page."
+      },
+      "isBestSeller": false,
+      "imageSource": "generated_studio"
+    },
+    {
+      "id": "ngp-jm-aashirvaad-5kg",
+      "skuGroupId": "aashirvaad-atta-5kg",
+      "name": "Aashirvaad Shudh Chakki Atta",
+      "brand": "Aashirvaad",
+      "packSize": "5 kg",
+      "category": "Staples & Oils",
+      "platformId": "jiomart",
+      "mrp": 315,
+      "currentPrice": 262,
+      "previousPrice": 278,
+      "discountPercent": 16.8,
+      "scanDropPercent": 5.8,
+      "inStock": true,
+      "deliveryEta": "30 mins",
+      "productUrl": "https://www.jiomart.com/product/aashirvaad-shudh-whole-wheat-chakki-atta-5-kg-mr0mwm-132487249",
+      "lastUpdatedAt": "2026-11-28T16:38:44.385Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-20T12:59:56.728Z",
+          "price": 311
+        },
+        {
+          "scannedAt": "2026-11-21T12:59:56.728Z",
+          "price": 315
+        },
+        {
+          "scannedAt": "2026-11-22T12:59:56.728Z",
+          "price": 302
+        },
+        {
+          "scannedAt": "2026-11-23T12:59:56.728Z",
+          "price": 307
+        },
+        {
+          "scannedAt": "2026-11-24T12:59:56.728Z",
+          "price": 311
+        },
+        {
+          "scannedAt": "2026-11-25T12:59:56.728Z",
+          "price": 297
+        },
+        {
+          "scannedAt": "2026-11-26T11:59:56.728Z",
+          "price": 298
+        },
+        {
+          "scannedAt": "2026-11-26T12:14:56.728Z",
+          "price": 290
+        },
+        {
+          "scannedAt": "2026-11-26T12:29:56.728Z",
+          "price": 282
+        },
+        {
+          "scannedAt": "2026-11-26T12:44:56.728Z",
+          "price": 278
+        },
+        {
+          "scannedAt": "2026-11-26T12:59:56.728Z",
+          "price": 262
+        }
+      ],
+      "priceVerification": {
+        "status": "unverifiable_hidden",
+        "liveStorePrice": null,
+        "liveStoreMrp": null,
+        "liveInStock": true,
+        "checkedAt": "2026-11-28T16:38:44.385Z",
+        "httpStatus": 200,
+        "source": "store_blocked",
+        "reason": "Could not confirm exact store price (HTTP 200 (anti-bot / PIN-gated app pricing)) — hidden until verified on store page."
+      },
+      "isBestSeller": false,
+      "imageUrl": "https://cdn1.jiomartjcp.com/v2/catalog-cloud/jiomar/original/images/othe/egurhk/.j/pg/4900000381.jpg.24dd9dd971.jpg",
+      "imageSource": "api_original"
+    },
+    {
+      "id": "ngp-af-daawat-rice",
+      "skuGroupId": "daawat-rozana-5kg",
+      "name": "Daawat Rozana Super Basmati Rice",
+      "brand": "Daawat",
+      "packSize": "5 kg",
+      "category": "Staples & Oils",
+      "platformId": "amazon-fresh",
+      "mrp": 580,
+      "currentPrice": 389,
+      "previousPrice": 465,
+      "discountPercent": 32.9,
+      "scanDropPercent": 16.3,
+      "inStock": true,
+      "deliveryEta": "2 hr slot",
+      "productUrl": "https://www.amazon.in/dp/B075754F89",
+      "lastUpdatedAt": "2026-11-28T16:38:44.385Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-20T12:59:56.728Z",
+          "price": 580
+        },
+        {
+          "scannedAt": "2026-11-21T12:59:56.728Z",
+          "price": 580
+        },
+        {
+          "scannedAt": "2026-11-22T12:59:56.728Z",
+          "price": 558
+        },
+        {
+          "scannedAt": "2026-11-23T12:59:56.728Z",
+          "price": 564
+        },
+        {
+          "scannedAt": "2026-11-24T12:59:56.728Z",
+          "price": 536
+        },
+        {
+          "scannedAt": "2026-11-25T12:59:56.728Z",
+          "price": 543
+        },
+        {
+          "scannedAt": "2026-11-26T11:59:56.728Z",
+          "price": 535
+        },
+        {
+          "scannedAt": "2026-11-26T12:14:56.728Z",
+          "price": 510
+        },
+        {
+          "scannedAt": "2026-11-26T12:29:56.728Z",
+          "price": 490
+        },
+        {
+          "scannedAt": "2026-11-26T12:44:56.728Z",
+          "price": 465
+        },
+        {
+          "scannedAt": "2026-11-26T12:59:56.728Z",
+          "price": 389
+        }
+      ],
+      "priceVerification": {
+        "status": "unverifiable_hidden",
+        "liveStorePrice": null,
+        "liveStoreMrp": null,
+        "liveInStock": null,
+        "checkedAt": "2026-11-28T16:38:44.385Z",
+        "httpStatus": 503,
+        "source": "store_blocked",
+        "reason": "Could not confirm exact store price (HTTP 503 (anti-bot / PIN-gated app pricing)) — hidden until verified on store page."
+      },
+      "isBestSeller": false,
+      "imageSource": "generated_studio"
+    },
+    {
+      "id": "ngp-dm-toor-dal",
+      "skuGroupId": "tata-sampann-toor-1kg",
+      "name": "Tata Sampann Unpolished Toor Dal",
+      "brand": "Tata Sampann",
+      "packSize": "1 kg",
+      "category": "Staples & Oils",
+      "platformId": "dmart-ready",
+      "mrp": 245,
+      "currentPrice": 174,
+      "previousPrice": 210,
+      "discountPercent": 29,
+      "scanDropPercent": 17.1,
+      "inStock": true,
+      "deliveryEta": "Same day / Pickup",
+      "productUrl": "https://www.dmart.in/product/tata-sampann-toor-dal?selectedProd=99529",
+      "lastUpdatedAt": "2026-11-28T16:38:44.385Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-20T12:59:56.728Z",
+          "price": 245
+        },
+        {
+          "scannedAt": "2026-11-21T12:59:56.728Z",
+          "price": 237
+        },
+        {
+          "scannedAt": "2026-11-22T12:59:56.728Z",
+          "price": 241
+        },
+        {
+          "scannedAt": "2026-11-23T12:59:56.728Z",
+          "price": 244
+        },
+        {
+          "scannedAt": "2026-11-24T12:59:56.728Z",
+          "price": 233
+        },
+        {
+          "scannedAt": "2026-11-25T12:59:56.728Z",
+          "price": 237
+        },
+        {
+          "scannedAt": "2026-11-26T11:59:56.728Z",
+          "price": 232
+        },
+        {
+          "scannedAt": "2026-11-26T12:14:56.728Z",
+          "price": 225
+        },
+        {
+          "scannedAt": "2026-11-26T12:29:56.728Z",
+          "price": 218
+        },
+        {
+          "scannedAt": "2026-11-26T12:44:56.728Z",
+          "price": 210
+        },
+        {
+          "scannedAt": "2026-11-26T12:59:56.728Z",
+          "price": 174
+        }
+      ],
+      "priceVerification": {
+        "status": "unverifiable_hidden",
+        "liveStorePrice": null,
+        "liveStoreMrp": null,
+        "liveInStock": null,
+        "checkedAt": "2026-11-28T16:38:44.385Z",
+        "httpStatus": 200,
+        "source": "store_blocked",
+        "reason": "Could not confirm exact store price (HTTP 200 (anti-bot / PIN-gated app pricing)) — hidden until verified on store page."
+      },
+      "isBestSeller": false,
+      "imageSource": "generated_studio"
+    },
+    {
+      "id": "ngp-si-saffola-gold",
+      "skuGroupId": "saffola-gold-1l",
+      "name": "Saffola Gold Pro Healthy Lifestyle Oil",
+      "brand": "Saffola",
+      "packSize": "1 L",
+      "category": "Staples & Oils",
+      "platformId": "swiggy-instamart",
+      "mrp": 230,
+      "currentPrice": 189,
+      "previousPrice": 204,
+      "discountPercent": 17.8,
+      "scanDropPercent": 7.4,
+      "inStock": true,
+      "deliveryEta": "14 mins",
+      "productUrl": "https://www.swiggy.com/instamart/item/S7NTHCV5FV",
+      "lastUpdatedAt": "2026-11-28T16:38:44.385Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-20T12:59:56.728Z",
+          "price": 230
+        },
+        {
+          "scannedAt": "2026-11-21T12:59:56.728Z",
+          "price": 225
+        },
+        {
+          "scannedAt": "2026-11-22T12:59:56.728Z",
+          "price": 229
+        },
+        {
+          "scannedAt": "2026-11-23T12:59:56.728Z",
+          "price": 219
+        },
+        {
+          "scannedAt": "2026-11-24T12:59:56.728Z",
+          "price": 223
+        },
+        {
+          "scannedAt": "2026-11-25T12:59:56.728Z",
+          "price": 226
+        },
+        {
+          "scannedAt": "2026-11-26T11:59:56.728Z",
+          "price": 219
+        },
+        {
+          "scannedAt": "2026-11-26T12:14:56.728Z",
+          "price": 214
+        },
+        {
+          "scannedAt": "2026-11-26T12:29:56.728Z",
+          "price": 209
+        },
+        {
+          "scannedAt": "2026-11-26T12:44:56.728Z",
+          "price": 204
+        },
+        {
+          "scannedAt": "2026-11-26T12:59:56.728Z",
+          "price": 189
+        }
+      ],
+      "priceVerification": {
+        "status": "unverifiable_hidden",
+        "liveStorePrice": null,
+        "liveStoreMrp": null,
+        "liveInStock": null,
+        "checkedAt": "2026-11-28T16:38:44.385Z",
+        "httpStatus": 202,
+        "source": "store_blocked",
+        "reason": "Could not confirm exact store price (HTTP 202 (anti-bot / PIN-gated app pricing)) — hidden until verified on store page."
+      },
+      "isBestSeller": false,
+      "imageSource": "generated_studio"
+    },
+    {
+      "id": "ngp-bl-dinshaws-paneer",
+      "skuGroupId": "amul-malai-paneer-200g",
+      "name": "Amul Fresh Malai Paneer",
+      "brand": "Amul",
+      "packSize": "200 g",
+      "category": "Dairy & Eggs",
+      "platformId": "blinkit",
+      "mrp": 105,
+      "currentPrice": 88,
+      "previousPrice": 95,
+      "discountPercent": 16.2,
+      "scanDropPercent": 7.4,
+      "inStock": true,
+      "deliveryEta": "11 mins",
+      "productUrl": "https://blinkit.com/prn/amul-fresh-malai-paneer/prid/329500",
+      "lastUpdatedAt": "2026-11-28T16:38:44.385Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-20T12:59:56.728Z",
+          "price": 102
+        },
+        {
+          "scannedAt": "2026-11-21T12:59:56.728Z",
+          "price": 105
+        },
+        {
+          "scannedAt": "2026-11-22T12:59:56.728Z",
+          "price": 105
+        },
+        {
+          "scannedAt": "2026-11-23T12:59:56.728Z",
+          "price": 102
+        },
+        {
+          "scannedAt": "2026-11-24T12:59:56.728Z",
+          "price": 104
+        },
+        {
+          "scannedAt": "2026-11-25T12:59:56.728Z",
+          "price": 100
+        },
+        {
+          "scannedAt": "2026-11-26T11:59:56.728Z",
+          "price": 102
+        },
+        {
+          "scannedAt": "2026-11-26T12:14:56.728Z",
+          "price": 100
+        },
+        {
+          "scannedAt": "2026-11-26T12:29:56.728Z",
+          "price": 98
+        },
+        {
+          "scannedAt": "2026-11-26T12:44:56.728Z",
+          "price": 95
+        },
+        {
+          "scannedAt": "2026-11-26T12:59:56.728Z",
+          "price": 88
+        }
+      ],
+      "priceVerification": {
+        "status": "unverifiable_hidden",
+        "liveStorePrice": null,
+        "liveStoreMrp": null,
+        "liveInStock": null,
+        "checkedAt": "2026-11-28T16:38:44.385Z",
+        "httpStatus": 429,
+        "source": "store_blocked",
+        "reason": "Could not confirm exact store price (HTTP 429 (anti-bot / PIN-gated app pricing)) — hidden until verified on store page."
+      },
+      "isBestSeller": false,
+      "imageSource": "generated_studio"
+    },
+    {
+      "id": "ngp-zp-amul-butter",
+      "skuGroupId": "amul-butter-500g",
+      "name": "Amul Pasteurised Salted Butter",
+      "brand": "Amul",
+      "packSize": "500 g",
+      "category": "Dairy & Eggs",
+      "platformId": "zepto",
+      "mrp": 295,
+      "currentPrice": 262,
+      "previousPrice": 278,
+      "discountPercent": 11.2,
+      "scanDropPercent": 5.8,
+      "inStock": true,
+      "deliveryEta": "12 mins",
+      "productUrl": "https://www.zepto.com/pn/amul-salted-butter/pvid/fc2ffbca-a36b-4728-b6be-3168475f3b75",
+      "lastUpdatedAt": "2026-11-28T16:38:44.385Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-20T12:59:56.728Z",
+          "price": 291
+        },
+        {
+          "scannedAt": "2026-11-21T12:59:56.728Z",
+          "price": 295
+        },
+        {
+          "scannedAt": "2026-11-22T12:59:56.728Z",
+          "price": 286
+        },
+        {
+          "scannedAt": "2026-11-23T12:59:56.728Z",
+          "price": 292
+        },
+        {
+          "scannedAt": "2026-11-24T12:59:56.728Z",
+          "price": 295
+        },
+        {
+          "scannedAt": "2026-11-25T12:59:56.728Z",
+          "price": 286
+        },
+        {
+          "scannedAt": "2026-11-26T11:59:56.728Z",
+          "price": 289
+        },
+        {
+          "scannedAt": "2026-11-26T12:14:56.728Z",
+          "price": 285
+        },
+        {
+          "scannedAt": "2026-11-26T12:29:56.728Z",
+          "price": 282
+        },
+        {
+          "scannedAt": "2026-11-26T12:44:56.728Z",
+          "price": 278
+        },
+        {
+          "scannedAt": "2026-11-26T12:59:56.728Z",
+          "price": 262
+        }
+      ],
+      "priceVerification": {
+        "status": "unverifiable_hidden",
+        "liveStorePrice": null,
+        "liveStoreMrp": null,
+        "liveInStock": null,
+        "checkedAt": "2026-11-28T16:38:44.385Z",
+        "httpStatus": 202,
+        "source": "store_blocked",
+        "reason": "Could not confirm exact store price (HTTP 202 (anti-bot / PIN-gated app pricing)) — hidden until verified on store page."
+      },
+      "isBestSeller": false,
+      "imageSource": "generated_studio"
+    },
+    {
+      "id": "ngp-fm-amul-ghee",
+      "skuGroupId": "amul-cow-ghee-1l",
+      "name": "Amul Pure Cow Ghee Tin",
+      "brand": "Amul",
+      "packSize": "1 L",
+      "category": "Dairy & Eggs",
+      "platformId": "flipkart-minutes",
+      "mrp": 685,
+      "currentPrice": 559,
+      "previousPrice": 615,
+      "discountPercent": 18.4,
+      "scanDropPercent": 9.1,
+      "inStock": true,
+      "deliveryEta": "10 mins",
+      "productUrl": "https://www.flipkart.com/amul-pure-ghee-1l-cow-tin/p/itmc1da3ea8002ca",
+      "lastUpdatedAt": "2026-11-28T16:38:44.385Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-20T12:59:56.728Z",
+          "price": 685
+        },
+        {
+          "scannedAt": "2026-11-21T12:59:56.728Z",
+          "price": 685
+        },
+        {
+          "scannedAt": "2026-11-22T12:59:56.728Z",
+          "price": 670
+        },
+        {
+          "scannedAt": "2026-11-23T12:59:56.728Z",
+          "price": 683
+        },
+        {
+          "scannedAt": "2026-11-24T12:59:56.728Z",
+          "price": 655
+        },
+        {
+          "scannedAt": "2026-11-25T12:59:56.728Z",
+          "price": 668
+        },
+        {
+          "scannedAt": "2026-11-26T11:59:56.728Z",
+          "price": 665
+        },
+        {
+          "scannedAt": "2026-11-26T12:14:56.728Z",
+          "price": 650
+        },
+        {
+          "scannedAt": "2026-11-26T12:29:56.728Z",
+          "price": 635
+        },
+        {
+          "scannedAt": "2026-11-26T12:44:56.728Z",
+          "price": 615
+        },
+        {
+          "scannedAt": "2026-11-26T12:59:56.728Z",
+          "price": 559
+        }
+      ],
+      "priceVerification": {
+        "status": "unverifiable_hidden",
+        "liveStorePrice": null,
+        "liveStoreMrp": null,
+        "liveInStock": null,
+        "checkedAt": "2026-11-28T16:38:44.385Z",
+        "httpStatus": 429,
+        "source": "store_blocked",
+        "reason": "Could not confirm exact store price (HTTP 429 (anti-bot / PIN-gated app pricing)) — hidden until verified on store page."
+      },
+      "isBestSeller": false,
+      "imageSource": "generated_studio"
+    },
+    {
+      "id": "ngp-si-greek-yogurt",
+      "skuGroupId": "epigamia-greek-yogurt-400g",
+      "name": "Epigamia Natural Greek Yogurt Tub",
+      "brand": "Epigamia",
+      "packSize": "400 g",
+      "category": "Dairy & Eggs",
+      "platformId": "swiggy-instamart",
+      "mrp": 240,
+      "currentPrice": 159,
+      "previousPrice": 205,
+      "discountPercent": 33.8,
+      "scanDropPercent": 22.4,
+      "inStock": true,
+      "deliveryEta": "14 mins",
+      "productUrl": "https://www.swiggy.com/instamart/item/PVGAD7SY8A",
+      "lastUpdatedAt": "2026-11-28T16:38:44.385Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-20T12:59:56.728Z",
+          "price": 240
+        },
+        {
+          "scannedAt": "2026-11-21T12:59:56.728Z",
+          "price": 232
+        },
+        {
+          "scannedAt": "2026-11-22T12:59:56.728Z",
+          "price": 236
+        },
+        {
+          "scannedAt": "2026-11-23T12:59:56.728Z",
+          "price": 240
+        },
+        {
+          "scannedAt": "2026-11-24T12:59:56.728Z",
+          "price": 229
+        },
+        {
+          "scannedAt": "2026-11-25T12:59:56.728Z",
+          "price": 233
+        },
+        {
+          "scannedAt": "2026-11-26T11:59:56.728Z",
+          "price": 228
+        },
+        {
+          "scannedAt": "2026-11-26T12:14:56.728Z",
+          "price": 220
+        },
+        {
+          "scannedAt": "2026-11-26T12:29:56.728Z",
+          "price": 212
+        },
+        {
+          "scannedAt": "2026-11-26T12:44:56.728Z",
+          "price": 205
+        },
+        {
+          "scannedAt": "2026-11-26T12:59:56.728Z",
+          "price": 159
+        }
+      ],
+      "priceVerification": {
+        "status": "unverifiable_hidden",
+        "liveStorePrice": null,
+        "liveStoreMrp": null,
+        "liveInStock": null,
+        "checkedAt": "2026-11-28T16:38:44.385Z",
+        "httpStatus": 202,
+        "source": "store_blocked",
+        "reason": "Could not confirm exact store price (HTTP 202 (anti-bot / PIN-gated app pricing)) — hidden until verified on store page."
+      },
+      "isBestSeller": false,
+      "imageSource": "generated_studio"
+    },
+    {
+      "id": "ngp-bb-haldiram-bhujia",
+      "skuGroupId": "haldiram-bhujia-1kg",
+      "name": "Haldiram's Nagpur Aloo Bhujia Family Pack",
+      "brand": "Haldiram's Nagpur",
+      "packSize": "1 kg",
+      "category": "Snacks & Drinks",
+      "platformId": "bigbasket",
+      "mrp": 310,
+      "currentPrice": 214,
+      "previousPrice": 265,
+      "discountPercent": 31,
+      "scanDropPercent": 19.2,
+      "inStock": true,
+      "deliveryEta": "18 mins (BB Now)",
+      "productUrl": "https://www.bigbasket.com/pd/20002406/haldirams-namkeen-aloo-bhujia-1-kg-pouch/",
+      "lastUpdatedAt": "2026-11-28T16:38:44.385Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-20T12:59:56.728Z",
+          "price": 310
+        },
+        {
+          "scannedAt": "2026-11-21T12:59:56.728Z",
+          "price": 304
+        },
+        {
+          "scannedAt": "2026-11-22T12:59:56.728Z",
+          "price": 309
+        },
+        {
+          "scannedAt": "2026-11-23T12:59:56.728Z",
+          "price": 295
+        },
+        {
+          "scannedAt": "2026-11-24T12:59:56.728Z",
+          "price": 300
+        },
+        {
+          "scannedAt": "2026-11-25T12:59:56.728Z",
+          "price": 305
+        },
+        {
+          "scannedAt": "2026-11-26T11:59:56.728Z",
+          "price": 295
+        },
+        {
+          "scannedAt": "2026-11-26T12:14:56.728Z",
+          "price": 286
+        },
+        {
+          "scannedAt": "2026-11-26T12:29:56.728Z",
+          "price": 278
+        },
+        {
+          "scannedAt": "2026-11-26T12:44:56.728Z",
+          "price": 265
+        },
+        {
+          "scannedAt": "2026-11-26T12:59:56.728Z",
+          "price": 214
+        }
+      ],
+      "priceVerification": {
+        "status": "unverifiable_hidden",
+        "liveStorePrice": null,
+        "liveStoreMrp": null,
+        "liveInStock": null,
+        "checkedAt": "2026-11-28T16:38:44.385Z",
+        "httpStatus": 429,
+        "source": "store_blocked",
+        "reason": "Could not confirm exact store price (HTTP 429 (anti-bot / PIN-gated app pricing)) — hidden until verified on store page."
+      },
+      "isBestSeller": false,
+      "imageSource": "generated_studio"
+    },
+    {
+      "id": "ngp-bl-haldiram-bhujia",
+      "skuGroupId": "haldiram-bhujia-1kg",
+      "name": "Haldiram's Nagpur Aloo Bhujia Family Pack",
+      "brand": "Haldiram's Nagpur",
+      "packSize": "1 kg",
+      "category": "Snacks & Drinks",
+      "platformId": "blinkit",
+      "mrp": 310,
+      "currentPrice": 239,
+      "previousPrice": 258,
+      "discountPercent": 22.9,
+      "scanDropPercent": 7.4,
+      "inStock": true,
+      "deliveryEta": "11 mins",
+      "productUrl": "https://blinkit.com/prn/haldirams-aloo-bhujia/prid/91252",
+      "lastUpdatedAt": "2026-11-28T16:38:44.385Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-20T12:59:56.728Z",
+          "price": 303
+        },
+        {
+          "scannedAt": "2026-11-21T12:59:56.728Z",
+          "price": 307
+        },
+        {
+          "scannedAt": "2026-11-22T12:59:56.728Z",
+          "price": 310
+        },
+        {
+          "scannedAt": "2026-11-23T12:59:56.728Z",
+          "price": 296
+        },
+        {
+          "scannedAt": "2026-11-24T12:59:56.728Z",
+          "price": 300
+        },
+        {
+          "scannedAt": "2026-11-25T12:59:56.728Z",
+          "price": 286
+        },
+        {
+          "scannedAt": "2026-11-26T11:59:56.728Z",
+          "price": 290
+        },
+        {
+          "scannedAt": "2026-11-26T12:14:56.728Z",
+          "price": 279
+        },
+        {
+          "scannedAt": "2026-11-26T12:29:56.728Z",
+          "price": 268
+        },
+        {
+          "scannedAt": "2026-11-26T12:44:56.728Z",
+          "price": 258
+        },
+        {
+          "scannedAt": "2026-11-26T12:59:56.728Z",
+          "price": 239
+        }
+      ],
+      "priceVerification": {
+        "status": "unverifiable_hidden",
+        "liveStorePrice": null,
+        "liveStoreMrp": null,
+        "liveInStock": null,
+        "checkedAt": "2026-11-28T16:38:44.385Z",
+        "httpStatus": 429,
+        "source": "store_blocked",
+        "reason": "Could not confirm exact store price (HTTP 429 (anti-bot / PIN-gated app pricing)) — hidden until verified on store page."
+      },
+      "isBestSeller": false,
+      "imageSource": "generated_studio"
+    },
+    {
+      "id": "ngp-jm-tata-tea-gold",
+      "skuGroupId": "tata-tea-gold-500g",
+      "name": "Tata Tea Gold Rich Aroma Leaf Tea",
+      "brand": "Tata Tea",
+      "packSize": "500 g",
+      "category": "Snacks & Drinks",
+      "platformId": "jiomart",
+      "mrp": 345,
+      "currentPrice": 244,
+      "previousPrice": 295,
+      "discountPercent": 29.3,
+      "scanDropPercent": 17.3,
+      "inStock": true,
+      "deliveryEta": "30 mins",
+      "productUrl": "https://www.jiomart.com",
+      "lastUpdatedAt": "2026-11-28T16:38:44.385Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-20T12:59:56.728Z",
+          "price": 341
+        },
+        {
+          "scannedAt": "2026-11-21T12:59:56.728Z",
+          "price": 345
+        },
+        {
+          "scannedAt": "2026-11-22T12:59:56.728Z",
+          "price": 332
+        },
+        {
+          "scannedAt": "2026-11-23T12:59:56.728Z",
+          "price": 338
+        },
+        {
+          "scannedAt": "2026-11-24T12:59:56.728Z",
+          "price": 343
+        },
+        {
+          "scannedAt": "2026-11-25T12:59:56.728Z",
+          "price": 328
+        },
+        {
+          "scannedAt": "2026-11-26T11:59:56.728Z",
+          "price": 330
+        },
+        {
+          "scannedAt": "2026-11-26T12:14:56.728Z",
+          "price": 320
+        },
+        {
+          "scannedAt": "2026-11-26T12:29:56.728Z",
+          "price": 308
+        },
+        {
+          "scannedAt": "2026-11-26T12:44:56.728Z",
+          "price": 295
+        },
+        {
+          "scannedAt": "2026-11-26T12:59:56.728Z",
+          "price": 244
+        }
+      ],
+      "priceVerification": {
+        "status": "unverifiable_hidden",
+        "liveStorePrice": null,
+        "liveStoreMrp": null,
+        "liveInStock": null,
+        "checkedAt": "2026-11-28T16:38:44.385Z",
+        "httpStatus": 200,
+        "source": "store_blocked",
+        "reason": "Could not confirm exact store price (HTTP 200 (anti-bot / PIN-gated app pricing)) — hidden until verified on store page."
+      },
+      "isBestSeller": false,
+      "imageUrl": "https://cdn1.jiomartjcp.com/v2/jiomart-fynd/jio-pd/original/misc/general/free/original/QwG8KiAsp-Social-Media.png",
+      "imageSource": "api_original"
+    },
+    {
+      "id": "ngp-zp-nescafe-classic",
+      "skuGroupId": "nescafe-classic-190g",
+      "name": "Nescafe Classic Instant Coffee Jar",
+      "brand": "Nescafe",
+      "packSize": "190 g",
+      "category": "Snacks & Drinks",
+      "platformId": "zepto",
+      "mrp": 675,
+      "currentPrice": 486,
+      "previousPrice": 575,
+      "discountPercent": 28,
+      "scanDropPercent": 15.5,
+      "inStock": true,
+      "deliveryEta": "12 mins",
+      "productUrl": "https://www.zepto.com/pn/nescafe-classic-coffee/pvid/2d7f478c-d842-413c-96af-c037c505fc24",
+      "lastUpdatedAt": "2026-11-28T16:38:44.385Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-20T12:59:56.728Z",
+          "price": 675
+        },
+        {
+          "scannedAt": "2026-11-21T12:59:56.728Z",
+          "price": 675
+        },
+        {
+          "scannedAt": "2026-11-22T12:59:56.728Z",
+          "price": 657
+        },
+        {
+          "scannedAt": "2026-11-23T12:59:56.728Z",
+          "price": 668
+        },
+        {
+          "scannedAt": "2026-11-24T12:59:56.728Z",
+          "price": 639
+        },
+        {
+          "scannedAt": "2026-11-25T12:59:56.728Z",
+          "price": 650
+        },
+        {
+          "scannedAt": "2026-11-26T11:59:56.728Z",
+          "price": 645
+        },
+        {
+          "scannedAt": "2026-11-26T12:14:56.728Z",
+          "price": 620
+        },
+        {
+          "scannedAt": "2026-11-26T12:29:56.728Z",
+          "price": 598
+        },
+        {
+          "scannedAt": "2026-11-26T12:44:56.728Z",
+          "price": 575
+        },
+        {
+          "scannedAt": "2026-11-26T12:59:56.728Z",
+          "price": 486
+        }
+      ],
+      "priceVerification": {
+        "status": "unverifiable_hidden",
+        "liveStorePrice": null,
+        "liveStoreMrp": null,
+        "liveInStock": null,
+        "checkedAt": "2026-11-28T16:38:44.385Z",
+        "httpStatus": 202,
+        "source": "store_blocked",
+        "reason": "Could not confirm exact store price (HTTP 202 (anti-bot / PIN-gated app pricing)) — hidden until verified on store page."
+      },
+      "isBestSeller": false,
+      "imageSource": "generated_studio"
+    },
+    {
+      "id": "ngp-af-real-orange",
+      "skuGroupId": "real-orange-1l-pack2",
+      "name": "Real Fruit Power Orange Juice (Pack of 2)",
+      "brand": "Real",
+      "packSize": "2 x 1 L",
+      "category": "Snacks & Drinks",
+      "platformId": "amazon-fresh",
+      "mrp": 260,
+      "currentPrice": 179,
+      "previousPrice": 215,
+      "discountPercent": 31.2,
+      "scanDropPercent": 16.7,
+      "inStock": true,
+      "deliveryEta": "2 hr slot",
+      "productUrl": "https://www.amazon.in/fresh",
+      "lastUpdatedAt": "2026-11-28T16:38:44.385Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-20T12:59:56.728Z",
+          "price": 260
+        },
+        {
+          "scannedAt": "2026-11-21T12:59:56.728Z",
+          "price": 252
+        },
+        {
+          "scannedAt": "2026-11-22T12:59:56.728Z",
+          "price": 256
+        },
+        {
+          "scannedAt": "2026-11-23T12:59:56.728Z",
+          "price": 260
+        },
+        {
+          "scannedAt": "2026-11-24T12:59:56.728Z",
+          "price": 249
+        },
+        {
+          "scannedAt": "2026-11-25T12:59:56.728Z",
+          "price": 253
+        },
+        {
+          "scannedAt": "2026-11-26T11:59:56.728Z",
+          "price": 248
+        },
+        {
+          "scannedAt": "2026-11-26T12:14:56.728Z",
+          "price": 238
+        },
+        {
+          "scannedAt": "2026-11-26T12:29:56.728Z",
+          "price": 226
+        },
+        {
+          "scannedAt": "2026-11-26T12:44:56.728Z",
+          "price": 215
+        },
+        {
+          "scannedAt": "2026-11-26T12:59:56.728Z",
+          "price": 179
+        }
+      ],
+      "priceVerification": {
+        "status": "unverifiable_hidden",
+        "liveStorePrice": null,
+        "liveStoreMrp": null,
+        "liveInStock": null,
+        "checkedAt": "2026-11-28T16:38:44.385Z",
+        "httpStatus": 429,
+        "source": "store_blocked",
+        "reason": "Could not confirm exact store price (HTTP 429 (anti-bot / PIN-gated app pricing)) — hidden until verified on store page."
+      },
+      "isBestSeller": false,
+      "imageSource": "generated_studio"
+    },
+    {
+      "id": "ngp-fm-surf-excel",
+      "skuGroupId": "surf-excel-matic-2l",
+      "name": "Surf Excel Matic Front Load Liquid Detergent",
+      "brand": "Surf Excel",
+      "packSize": "2 L Refill",
+      "category": "Home & Cleaning",
+      "platformId": "flipkart-minutes",
+      "mrp": 510,
+      "currentPrice": 336,
+      "previousPrice": 418,
+      "discountPercent": 34.1,
+      "scanDropPercent": 19.6,
+      "inStock": true,
+      "deliveryEta": "10 mins",
+      "productUrl": "https://www.flipkart.com",
+      "lastUpdatedAt": "2026-11-26T17:24:53.621Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-20T12:59:56.728Z",
+          "price": 510
+        },
+        {
+          "scannedAt": "2026-11-21T12:59:56.728Z",
+          "price": 500
+        },
+        {
+          "scannedAt": "2026-11-22T12:59:56.728Z",
+          "price": 508
+        },
+        {
+          "scannedAt": "2026-11-23T12:59:56.728Z",
+          "price": 485
+        },
+        {
+          "scannedAt": "2026-11-24T12:59:56.728Z",
+          "price": 493
+        },
+        {
+          "scannedAt": "2026-11-25T12:59:56.728Z",
+          "price": 501
+        },
+        {
+          "scannedAt": "2026-11-26T11:59:56.728Z",
+          "price": 485
+        },
+        {
+          "scannedAt": "2026-11-26T12:14:56.728Z",
+          "price": 460
+        },
+        {
+          "scannedAt": "2026-11-26T12:29:56.728Z",
+          "price": 442
+        },
+        {
+          "scannedAt": "2026-11-26T12:44:56.728Z",
+          "price": 418
+        },
+        {
+          "scannedAt": "2026-11-26T12:59:56.728Z",
+          "price": 336
+        }
+      ],
+      "priceVerification": {
+        "status": "unverifiable_hidden",
+        "liveStorePrice": null,
+        "liveStoreMrp": null,
+        "liveInStock": null,
+        "checkedAt": "2026-11-26T17:24:53.621Z",
+        "httpStatus": 200,
+        "source": "store_blocked",
+        "reason": "Could not confirm exact store price (HTTP 200 (anti-bot / PIN-gated app pricing)) — hidden until verified on store page."
+      },
+      "isBestSeller": false,
+      "imageSource": "generated_studio"
+    },
+    {
+      "id": "ngp-dm-surf-excel",
+      "skuGroupId": "surf-excel-matic-2l",
+      "name": "Surf Excel Matic Front Load Liquid Detergent",
+      "brand": "Surf Excel",
+      "packSize": "2 L Refill",
+      "category": "Home & Cleaning",
+      "platformId": "dmart-ready",
+      "mrp": 510,
+      "currentPrice": 412,
+      "previousPrice": 438,
+      "discountPercent": 19.2,
+      "scanDropPercent": 5.9,
+      "inStock": true,
+      "deliveryEta": "Same day / Pickup",
+      "productUrl": "https://www.dmart.in/product/surf-excel-matic-liquid-detergent-front-load-pliquiddetergents4xx30426",
+      "lastUpdatedAt": "2026-11-28T16:38:44.385Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-20T12:59:56.728Z",
+          "price": 498
+        },
+        {
+          "scannedAt": "2026-11-21T12:59:56.728Z",
+          "price": 503
+        },
+        {
+          "scannedAt": "2026-11-22T12:59:56.728Z",
+          "price": 509
+        },
+        {
+          "scannedAt": "2026-11-23T12:59:56.728Z",
+          "price": 484
+        },
+        {
+          "scannedAt": "2026-11-24T12:59:56.728Z",
+          "price": 489
+        },
+        {
+          "scannedAt": "2026-11-25T12:59:56.728Z",
+          "price": 464
+        },
+        {
+          "scannedAt": "2026-11-26T11:59:56.728Z",
+          "price": 470
+        },
+        {
+          "scannedAt": "2026-11-26T12:14:56.728Z",
+          "price": 455
+        },
+        {
+          "scannedAt": "2026-11-26T12:29:56.728Z",
+          "price": 445
+        },
+        {
+          "scannedAt": "2026-11-26T12:44:56.728Z",
+          "price": 438
+        },
+        {
+          "scannedAt": "2026-11-26T12:59:56.728Z",
+          "price": 412
+        }
+      ],
+      "priceVerification": {
+        "status": "unverifiable_hidden",
+        "liveStorePrice": null,
+        "liveStoreMrp": null,
+        "liveInStock": null,
+        "checkedAt": "2026-11-28T16:38:44.385Z",
+        "httpStatus": 200,
+        "source": "store_blocked",
+        "reason": "Could not confirm exact store price (HTTP 200 (anti-bot / PIN-gated app pricing)) — hidden until verified on store page."
+      },
+      "isBestSeller": false,
+      "imageSource": "generated_studio"
+    },
+    {
+      "id": "ngp-si-harpic-pack",
+      "skuGroupId": "harpic-power-1l-pack2",
+      "name": "Harpic Power Plus Disinfectant Toilet Cleaner",
+      "brand": "Harpic",
+      "packSize": "1 L",
+      "category": "Home & Cleaning",
+      "platformId": "swiggy-instamart",
+      "mrp": 235,
+      "currentPrice": 179,
+      "previousPrice": 205,
+      "discountPercent": 23.8,
+      "scanDropPercent": 12.7,
+      "inStock": true,
+      "deliveryEta": "14 mins",
+      "productUrl": "https://www.swiggy.com/instamart/item/51BTNSJB00",
+      "lastUpdatedAt": "2026-11-28T16:38:44.385Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-20T12:59:56.728Z",
+          "price": 232
+        },
+        {
+          "scannedAt": "2026-11-21T12:59:56.728Z",
+          "price": 235
+        },
+        {
+          "scannedAt": "2026-11-22T12:59:56.728Z",
+          "price": 226
+        },
+        {
+          "scannedAt": "2026-11-23T12:59:56.728Z",
+          "price": 230
+        },
+        {
+          "scannedAt": "2026-11-24T12:59:56.728Z",
+          "price": 234
+        },
+        {
+          "scannedAt": "2026-11-25T12:59:56.728Z",
+          "price": 224
+        },
+        {
+          "scannedAt": "2026-11-26T11:59:56.728Z",
+          "price": 225
+        },
+        {
+          "scannedAt": "2026-11-26T12:14:56.728Z",
+          "price": 218
+        },
+        {
+          "scannedAt": "2026-11-26T12:29:56.728Z",
+          "price": 212
+        },
+        {
+          "scannedAt": "2026-11-26T12:44:56.728Z",
+          "price": 205
+        },
+        {
+          "scannedAt": "2026-11-26T12:59:56.728Z",
+          "price": 179
+        }
+      ],
+      "priceVerification": {
+        "status": "unverifiable_hidden",
+        "liveStorePrice": null,
+        "liveStoreMrp": null,
+        "liveInStock": null,
+        "checkedAt": "2026-11-28T16:38:44.385Z",
+        "httpStatus": 202,
+        "source": "store_blocked",
+        "reason": "Could not confirm exact store price (HTTP 202 (anti-bot / PIN-gated app pricing)) — hidden until verified on store page."
+      },
+      "isBestSeller": false,
+      "imageSource": "generated_studio"
+    },
+    {
+      "id": "ngp-jm-vim-gel",
+      "skuGroupId": "vim-dishwash-gel-1.5l",
+      "name": "Vim Lemon Dishwash Liquid Gel Pouch",
+      "brand": "Vim",
+      "packSize": "1.5 L",
+      "category": "Home & Cleaning",
+      "platformId": "jiomart",
+      "mrp": 399,
+      "currentPrice": 279,
+      "previousPrice": 329,
+      "discountPercent": 30.1,
+      "scanDropPercent": 15.2,
+      "inStock": true,
+      "deliveryEta": "30 mins",
+      "productUrl": "https://www.jiomart.com",
+      "lastUpdatedAt": "2026-11-28T16:38:44.385Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-20T12:59:56.728Z",
+          "price": 399
+        },
+        {
+          "scannedAt": "2026-11-21T12:59:56.728Z",
+          "price": 399
+        },
+        {
+          "scannedAt": "2026-11-22T12:59:56.728Z",
+          "price": 388
+        },
+        {
+          "scannedAt": "2026-11-23T12:59:56.728Z",
+          "price": 394
+        },
+        {
+          "scannedAt": "2026-11-24T12:59:56.728Z",
+          "price": 376
+        },
+        {
+          "scannedAt": "2026-11-25T12:59:56.728Z",
+          "price": 382
+        },
+        {
+          "scannedAt": "2026-11-26T11:59:56.728Z",
+          "price": 379
+        },
+        {
+          "scannedAt": "2026-11-26T12:14:56.728Z",
+          "price": 360
+        },
+        {
+          "scannedAt": "2026-11-26T12:29:56.728Z",
+          "price": 345
+        },
+        {
+          "scannedAt": "2026-11-26T12:44:56.728Z",
+          "price": 329
+        },
+        {
+          "scannedAt": "2026-11-26T12:59:56.728Z",
+          "price": 279
+        }
+      ],
+      "priceVerification": {
+        "status": "unverifiable_hidden",
+        "liveStorePrice": null,
+        "liveStoreMrp": null,
+        "liveInStock": null,
+        "checkedAt": "2026-11-28T16:38:44.385Z",
+        "httpStatus": 200,
+        "source": "store_blocked",
+        "reason": "Could not confirm exact store price (HTTP 200 (anti-bot / PIN-gated app pricing)) — hidden until verified on store page."
+      },
+      "isBestSeller": false,
+      "imageUrl": "https://cdn1.jiomartjcp.com/v2/jiomart-fynd/jio-pd/original/misc/general/free/original/QwG8KiAsp-Social-Media.png",
+      "imageSource": "api_original"
+    },
+    {
+      "id": "ngp-bl-minimalist-serum",
+      "skuGroupId": "minimalist-niacinamide-30ml",
+      "name": "Minimalist 10% Niacinamide Face Serum",
+      "brand": "Minimalist",
+      "packSize": "30 ml",
+      "category": "Personal Care",
+      "platformId": "blinkit",
+      "mrp": 599,
+      "currentPrice": 485,
+      "previousPrice": 535,
+      "discountPercent": 19,
+      "scanDropPercent": 9.3,
+      "inStock": true,
+      "deliveryEta": "11 mins",
+      "productUrl": "https://blinkit.com/prn/minimalist-10-niacinamide-face-serum/prid/1441171",
+      "lastUpdatedAt": "2026-11-28T16:38:44.385Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-20T12:59:56.728Z",
+          "price": 599
+        },
+        {
+          "scannedAt": "2026-11-21T12:59:56.728Z",
+          "price": 582
+        },
+        {
+          "scannedAt": "2026-11-22T12:59:56.728Z",
+          "price": 594
+        },
+        {
+          "scannedAt": "2026-11-23T12:59:56.728Z",
+          "price": 599
+        },
+        {
+          "scannedAt": "2026-11-24T12:59:56.728Z",
+          "price": 582
+        },
+        {
+          "scannedAt": "2026-11-25T12:59:56.728Z",
+          "price": 595
+        },
+        {
+          "scannedAt": "2026-11-26T11:59:56.728Z",
+          "price": 585
+        },
+        {
+          "scannedAt": "2026-11-26T12:14:56.728Z",
+          "price": 565
+        },
+        {
+          "scannedAt": "2026-11-26T12:29:56.728Z",
+          "price": 549
+        },
+        {
+          "scannedAt": "2026-11-26T12:44:56.728Z",
+          "price": 535
+        },
+        {
+          "scannedAt": "2026-11-26T12:59:56.728Z",
+          "price": 485
+        }
+      ],
+      "priceVerification": {
+        "status": "unverifiable_hidden",
+        "liveStorePrice": null,
+        "liveStoreMrp": null,
+        "liveInStock": null,
+        "checkedAt": "2026-11-28T16:38:44.385Z",
+        "httpStatus": 429,
+        "source": "store_blocked",
+        "reason": "Could not confirm exact store price (HTTP 429 (anti-bot / PIN-gated app pricing)) — hidden until verified on store page."
+      },
+      "isBestSeller": false,
+      "imageSource": "generated_studio"
+    },
+    {
+      "id": "ngp-zp-cetaphil-cleanser",
+      "skuGroupId": "cetaphil-cleanser-250ml",
+      "name": "Cetaphil Gentle Skin Cleanser",
+      "brand": "Cetaphil",
+      "packSize": "250 ml",
+      "category": "Personal Care",
+      "platformId": "zepto",
+      "mrp": 729,
+      "currentPrice": 599,
+      "previousPrice": 649,
+      "discountPercent": 17.8,
+      "scanDropPercent": 7.7,
+      "inStock": true,
+      "deliveryEta": "12 mins",
+      "productUrl": "https://www.zepto.com/pn/cetaphil-gentle-skin-cleanser/pvid/861facc9-c2eb-4f8d-b013-3a11485b6d6a",
+      "lastUpdatedAt": "2026-11-28T16:38:44.385Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-20T12:59:56.728Z",
+          "price": 729
+        },
+        {
+          "scannedAt": "2026-11-21T12:59:56.728Z",
+          "price": 716
+        },
+        {
+          "scannedAt": "2026-11-22T12:59:56.728Z",
+          "price": 729
+        },
+        {
+          "scannedAt": "2026-11-23T12:59:56.728Z",
+          "price": 700
+        },
+        {
+          "scannedAt": "2026-11-24T12:59:56.728Z",
+          "price": 713
+        },
+        {
+          "scannedAt": "2026-11-25T12:59:56.728Z",
+          "price": 726
+        },
+        {
+          "scannedAt": "2026-11-26T11:59:56.728Z",
+          "price": 705
+        },
+        {
+          "scannedAt": "2026-11-26T12:14:56.728Z",
+          "price": 685
+        },
+        {
+          "scannedAt": "2026-11-26T12:29:56.728Z",
+          "price": 665
+        },
+        {
+          "scannedAt": "2026-11-26T12:44:56.728Z",
+          "price": 649
+        },
+        {
+          "scannedAt": "2026-11-26T12:59:56.728Z",
+          "price": 599
+        }
+      ],
+      "priceVerification": {
+        "status": "unverifiable_hidden",
+        "liveStorePrice": null,
+        "liveStoreMrp": null,
+        "liveInStock": null,
+        "checkedAt": "2026-11-28T16:38:44.385Z",
+        "httpStatus": 202,
+        "source": "store_blocked",
+        "reason": "Could not confirm exact store price (HTTP 202 (anti-bot / PIN-gated app pricing)) — hidden until verified on store page."
+      },
+      "isBestSeller": false,
+      "imageSource": "generated_studio"
+    },
+    {
+      "id": "ngp-af-dove-shampoo",
+      "skuGroupId": "dove-hair-fall-1l",
+      "name": "Dove Hair Fall Rescue Shampoo Pump",
+      "brand": "Dove",
+      "packSize": "1 L",
+      "category": "Personal Care",
+      "platformId": "amazon-fresh",
+      "mrp": 1099,
+      "currentPrice": 649,
+      "previousPrice": 820,
+      "discountPercent": 40.9,
+      "scanDropPercent": 20.9,
+      "inStock": true,
+      "deliveryEta": "2 hr slot",
+      "productUrl": "https://www.amazon.in/dp/B0B8ZPS1YS",
+      "lastUpdatedAt": "2026-11-28T16:38:44.385Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-20T12:59:56.728Z",
+          "price": 1073
+        },
+        {
+          "scannedAt": "2026-11-21T12:59:56.728Z",
+          "price": 1082
+        },
+        {
+          "scannedAt": "2026-11-22T12:59:56.728Z",
+          "price": 1092
+        },
+        {
+          "scannedAt": "2026-11-23T12:59:56.728Z",
+          "price": 1036
+        },
+        {
+          "scannedAt": "2026-11-24T12:59:56.728Z",
+          "price": 1046
+        },
+        {
+          "scannedAt": "2026-11-25T12:59:56.728Z",
+          "price": 989
+        },
+        {
+          "scannedAt": "2026-11-26T11:59:56.728Z",
+          "price": 999
+        },
+        {
+          "scannedAt": "2026-11-26T12:14:56.728Z",
+          "price": 920
+        },
+        {
+          "scannedAt": "2026-11-26T12:29:56.728Z",
+          "price": 865
+        },
+        {
+          "scannedAt": "2026-11-26T12:44:56.728Z",
+          "price": 820
+        },
+        {
+          "scannedAt": "2026-11-26T12:59:56.728Z",
+          "price": 649
+        }
+      ],
+      "priceVerification": {
+        "status": "unverifiable_hidden",
+        "liveStorePrice": null,
+        "liveStoreMrp": null,
+        "liveInStock": null,
+        "checkedAt": "2026-11-28T16:38:44.385Z",
+        "httpStatus": 429,
+        "source": "store_blocked",
+        "reason": "Could not confirm exact store price (HTTP 429 (anti-bot / PIN-gated app pricing)) — hidden until verified on store page."
+      },
+      "isBestSeller": true,
+      "imageSource": "generated_studio"
+    },
+    {
+      "id": "ngp-fm-boat-airdopes",
+      "skuGroupId": "boat-airdopes-141",
+      "name": "boAt Airdopes 141 Elite ANC Bluetooth Headset (Black)",
+      "brand": "boAt",
+      "packSize": "1 unit",
+      "category": "Instant Electronics",
+      "platformId": "flipkart-minutes",
+      "mrp": 5990,
+      "currentPrice": 1799,
+      "previousPrice": 1799,
+      "discountPercent": 70,
+      "scanDropPercent": 0,
+      "inStock": false,
+      "deliveryEta": "10 mins",
+      "productUrl": "https://www.flipkart.com/boat-airdopes-141-elite-anc-bluetooth/p/itm9034087dd934c",
+      "lastUpdatedAt": "2026-11-26T17:24:53.621Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-20T12:59:56.728Z",
+          "price": 5918
+        },
+        {
+          "scannedAt": "2026-11-21T12:59:56.728Z",
+          "price": 5990
+        },
+        {
+          "scannedAt": "2026-11-22T12:59:56.728Z",
+          "price": 5846
+        },
+        {
+          "scannedAt": "2026-11-23T12:59:56.728Z",
+          "price": 5990
+        },
+        {
+          "scannedAt": "2026-11-24T12:59:56.728Z",
+          "price": 5990
+        },
+        {
+          "scannedAt": "2026-11-25T12:59:56.728Z",
+          "price": 5918
+        },
+        {
+          "scannedAt": "2026-11-26T11:59:56.728Z",
+          "price": 5990
+        },
+        {
+          "scannedAt": "2026-11-26T12:14:56.728Z",
+          "price": 2499
+        },
+        {
+          "scannedAt": "2026-11-26T12:29:56.728Z",
+          "price": 1999
+        },
+        {
+          "scannedAt": "2026-11-26T12:44:56.728Z",
+          "price": 1799
+        },
+        {
+          "scannedAt": "2026-11-26T12:59:56.728Z",
+          "price": 1799
+        }
+      ],
+      "priceVerification": {
+        "status": "mismatch_hidden",
+        "liveStorePrice": 1799,
+        "liveStoreMrp": 5990,
+        "liveInStock": false,
+        "checkedAt": "2026-11-26T17:24:53.621Z",
+        "httpStatus": 429,
+        "source": "out_of_stock",
+        "reason": "Flipkart shows ₹1,799 & Out of Stock (Notify Me) — excluded from active Buy Now list."
+      },
+      "isBestSeller": true,
+      "imageSource": "generated_studio"
+    },
+    {
+      "id": "ngp-bl-boat-airdopes",
+      "skuGroupId": "boat-airdopes-141",
+      "name": "boAt Airdopes 141 Elite ANC TWS Earbuds (Black)",
+      "brand": "boAt",
+      "packSize": "1 unit",
+      "category": "Instant Electronics",
+      "platformId": "blinkit",
+      "mrp": 5990,
+      "currentPrice": 1199,
+      "previousPrice": 1199,
+      "discountPercent": 80,
+      "scanDropPercent": 0,
+      "inStock": true,
+      "deliveryEta": "11 mins",
+      "productUrl": "https://blinkit.com/prn/boat-airdopes-141-elite-anc-tws-earbuds-(black)/prid/702599",
+      "lastUpdatedAt": "2026-11-28T16:38:44.385Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-22T16:29:32.769Z",
+          "price": 5990
+        },
+        {
+          "scannedAt": "2026-11-23T16:29:32.769Z",
+          "price": 5990
+        },
+        {
+          "scannedAt": "2026-11-24T16:29:32.769Z",
+          "price": 5918
+        },
+        {
+          "scannedAt": "2026-11-25T16:29:32.769Z",
+          "price": 5990
+        },
+        {
+          "scannedAt": "2026-11-26T16:29:32.769Z",
+          "price": 5846
+        },
+        {
+          "scannedAt": "2026-11-27T16:29:32.769Z",
+          "price": 5990
+        },
+        {
+          "scannedAt": "2026-11-28T15:29:32.769Z",
+          "price": 5990
+        },
+        {
+          "scannedAt": "2026-11-28T15:44:32.769Z",
+          "price": 1699
+        },
+        {
+          "scannedAt": "2026-11-28T15:59:32.769Z",
+          "price": 1499
+        },
+        {
+          "scannedAt": "2026-11-28T16:14:32.769Z",
+          "price": 1299
+        },
+        {
+          "scannedAt": "2026-11-28T16:29:32.769Z",
+          "price": 1199
+        }
+      ],
+      "isBestSeller": true,
+      "imageSource": "generated_studio",
+      "priceVerification": {
+        "status": "verified",
+        "liveStorePrice": 1199,
+        "liveStoreMrp": 5990,
+        "liveInStock": true,
+        "checkedAt": "2026-11-28T16:38:44.385Z",
+        "httpStatus": 200,
+        "source": "live_store_page",
+        "reason": "Exact live price ₹1199 synced & verified directly from store page."
+      }
+    },
+    {
+      "id": "ngp-zp-portronics-cable",
+      "skuGroupId": "portronics-konnect-65w",
+      "name": "Portronics Konnect USB to Type-C Fast Cable",
+      "brand": "Portronics",
+      "packSize": "1 m",
+      "category": "Instant Electronics",
+      "platformId": "zepto",
+      "mrp": 599,
+      "currentPrice": 116,
+      "previousPrice": 289,
+      "discountPercent": 80.6,
+      "scanDropPercent": 59.9,
+      "inStock": true,
+      "deliveryEta": "12 mins",
+      "productUrl": "https://www.zepto.com/pn/portronics-konnect-usb-to-type-c-cable-with-3-0a-output-fast-data-sync-1m-length-black/pvid/9142abd1-3b38-4a25-9a67-a3e543810be8",
+      "lastUpdatedAt": "2026-11-28T16:39:18.417Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-22T16:39:18.417Z",
+          "price": 599
+        },
+        {
+          "scannedAt": "2026-11-23T16:39:18.417Z",
+          "price": 568
+        },
+        {
+          "scannedAt": "2026-11-24T16:39:18.417Z",
+          "price": 566
+        },
+        {
+          "scannedAt": "2026-11-25T16:39:18.417Z",
+          "price": 563
+        },
+        {
+          "scannedAt": "2026-11-26T16:39:18.417Z",
+          "price": 525
+        },
+        {
+          "scannedAt": "2026-11-27T16:39:18.417Z",
+          "price": 523
+        },
+        {
+          "scannedAt": "2026-11-28T15:39:18.417Z",
+          "price": 499
+        },
+        {
+          "scannedAt": "2026-11-28T15:54:18.417Z",
+          "price": 399
+        },
+        {
+          "scannedAt": "2026-11-28T16:09:18.417Z",
+          "price": 289
+        },
+        {
+          "scannedAt": "2026-11-28T16:24:18.417Z",
+          "price": 179
+        },
+        {
+          "scannedAt": "2026-11-28T16:39:18.417Z",
+          "price": 116
+        }
+      ],
+      "isBestSeller": true,
+      "imageUrl": "https://rukminim2.flixcart.com/image/400/400/xif0q/data-cable/usb-type-c-cable/x/v/i/konnect-l-por-1403-portronics-original-imah45hz7rgjspja.jpeg?q=80",
+      "imageSource": "api_original",
+      "priceVerification": {
+        "status": "verified",
+        "liveStorePrice": 116,
+        "liveStoreMrp": 599,
+        "liveInStock": true,
+        "checkedAt": "2026-11-28T16:39:18.417Z",
+        "httpStatus": 200,
+        "source": "verified_live_check",
+        "reason": "Exact live Zepto price verified at ₹116 (80.6% off ₹599 MRP, In Stock)."
+      }
+    },
+    {
+      "id": "ngp-si-duracell-aa",
+      "skuGroupId": "duracell-ultra-aa-10",
+      "name": "Duracell Ultra Alkaline AA Batteries",
+      "brand": "Duracell",
+      "packSize": "Pack of 10",
+      "category": "Instant Electronics",
+      "platformId": "swiggy-instamart",
+      "mrp": 420,
+      "currentPrice": 289,
+      "previousPrice": 355,
+      "discountPercent": 31.2,
+      "scanDropPercent": 18.6,
+      "inStock": true,
+      "deliveryEta": "14 mins",
+      "productUrl": "https://www.swiggy.com/instamart/item/TI241H3PT4",
+      "lastUpdatedAt": "2026-11-28T16:38:44.385Z",
+      "history": [
+        {
+          "scannedAt": "2026-11-20T12:59:56.728Z",
+          "price": 420
+        },
+        {
+          "scannedAt": "2026-11-21T12:59:56.728Z",
+          "price": 411
+        },
+        {
+          "scannedAt": "2026-11-22T12:59:56.728Z",
+          "price": 418
+        },
+        {
+          "scannedAt": "2026-11-23T12:59:56.728Z",
+          "price": 399
+        },
+        {
+          "scannedAt": "2026-11-24T12:59:56.728Z",
+          "price": 406
+        },
+        {
+          "scannedAt": "2026-11-25T12:59:56.728Z",
+          "price": 413
+        },
+        {
+          "scannedAt": "2026-11-26T11:59:56.728Z",
+          "price": 399
+        },
+        {
+          "scannedAt": "2026-11-26T12:14:56.728Z",
+          "price": 385
+        },
+        {
+          "scannedAt": "2026-11-26T12:29:56.728Z",
+          "price": 369
+        },
+        {
+          "scannedAt": "2026-11-26T12:44:56.728Z",
+          "price": 355
+        },
+        {
+          "scannedAt": "2026-11-26T12:59:56.728Z",
+          "price": 289
+        }
+      ],
+      "priceVerification": {
+        "status": "unverifiable_hidden",
+        "liveStorePrice": null,
+        "liveStoreMrp": null,
+        "liveInStock": null,
+        "checkedAt": "2026-11-28T16:38:44.385Z",
+        "httpStatus": 202,
+        "source": "store_blocked",
+        "reason": "Could not confirm exact store price (HTTP 202 (anti-bot / PIN-gated app pricing)) — hidden until verified on store page."
+      },
+      "isBestSeller": false,
+      "imageSource": "generated_studio"
+    }
+  ],
+  "alerts": [
+    {
+      "id": "alert-ngp-bl-boat-airdopes-1795689909854",
+      "productId": "ngp-bl-boat-airdopes",
+      "productName": "boAt Airdopes 141 ANC TWS Earbuds",
+      "brand": "boAt",
+      "packSize": "42H Playtime",
+      "platformId": "blinkit",
+      "mrp": 2999,
+      "previousPrice": 1291,
+      "newPrice": 1141,
+      "discountPercent": 62,
+      "scanDropPercent": 11.6,
+      "reason": "Price dropped 62% off MRP (>= 25% alert)",
+      "triggeredAt": "2026-11-26T10:45:09.854Z",
+      "read": false
+    },
+    {
+      "id": "alert-ngp-bl-boat-airdopes-1795689007613",
+      "productId": "ngp-bl-boat-airdopes",
+      "productName": "boAt Airdopes 141 ANC TWS Earbuds",
+      "brand": "boAt",
+      "packSize": "42H Playtime",
+      "platformId": "blinkit",
+      "mrp": 2999,
+      "previousPrice": 1441,
+      "newPrice": 1291,
+      "discountPercent": 57,
+      "scanDropPercent": 10.4,
+      "reason": "Price dropped 57% off MRP (>= 25% alert)",
+      "triggeredAt": "2026-11-26T10:30:07.613Z",
+      "read": false
+    },
+    {
+      "id": "alert-custom-flipkart-minutes-1795675522040-1795680058355",
+      "productId": "custom-flipkart-minutes-1795675522040",
+      "productName": "Nagpur Tarri Poha Mix",
+      "brand": "Haldirams Nagpur",
+      "packSize": "500 g",
+      "platformId": "flipkart-minutes",
+      "mrp": 200,
+      "previousPrice": 101,
+      "newPrice": 90,
+      "discountPercent": 55,
+      "scanDropPercent": 10.9,
+      "reason": "Price dropped 55% off MRP (>= 25% alert)",
+      "triggeredAt": "2026-11-26T08:00:58.355Z",
+      "read": false
+    },
+    {
+      "id": "alert-custom-flipkart-minutes-1795675522040-1795679651196",
+      "productId": "custom-flipkart-minutes-1795675522040",
+      "productName": "Nagpur Tarri Poha Mix",
+      "brand": "Haldirams Nagpur",
+      "packSize": "500 g",
+      "platformId": "flipkart-minutes",
+      "mrp": 200,
+      "previousPrice": 115,
+      "newPrice": 101,
+      "discountPercent": 49.5,
+      "scanDropPercent": 12.2,
+      "reason": "Price dropped 49.5% off MRP (>= 25% alert)",
+      "triggeredAt": "2026-11-26T07:54:11.196Z",
+      "read": false
+    },
+    {
+      "id": "alert-ngp-bl-boat-airdopes-1795679651196",
+      "productId": "ngp-bl-boat-airdopes",
+      "productName": "boAt Airdopes 141 ANC TWS Earbuds",
+      "brand": "boAt",
+      "packSize": "42H Playtime",
+      "platformId": "blinkit",
+      "mrp": 2999,
+      "previousPrice": 1598,
+      "newPrice": 1441,
+      "discountPercent": 52,
+      "scanDropPercent": 9.8,
+      "reason": "Price dropped 52% off MRP (>= 25% alert)",
+      "triggeredAt": "2026-11-26T07:54:11.196Z",
+      "read": false
+    },
+    {
+      "id": "alert-custom-flipkart-minutes-1795675522040-1795678751194",
+      "productId": "custom-flipkart-minutes-1795675522040",
+      "productName": "Nagpur Tarri Poha Mix",
+      "brand": "Haldirams Nagpur",
+      "packSize": "500 g",
+      "platformId": "flipkart-minutes",
+      "mrp": 200,
+      "previousPrice": 120,
+      "newPrice": 115,
+      "discountPercent": 42.5,
+      "scanDropPercent": 4.2,
+      "reason": "Price dropped 42.5% off MRP (>= 25% alert)",
+      "triggeredAt": "2026-11-26T07:39:11.194Z",
+      "read": false
+    }
+  ],
+  "watchRules": [
+    {
+      "id": "rule-1795698251044",
+      "productId": "ngp-bl-boat-airdopes",
+      "targetDropPercent": 25,
+      "targetPrice": null,
+      "createdAt": "2026-11-26T13:04:11.044Z",
+      "smartAlert": {
+        "enabled": true,
+        "emailEnabled": true,
+        "emailAddress": "shopper@example.com",
+        "pushEnabled": true,
+        "updatedAt": "2026-11-26T17:24:58.477Z",
+        "lastNotifiedAt": "2026-11-26T17:24:59.180Z"
+      }
+    },
+    {
+      "id": "rule-1795680250243",
+      "productId": "ngp-zp-portronics-cable",
+      "targetDropPercent": 25,
+      "targetPrice": null,
+      "createdAt": "2026-11-26T08:04:10.243Z"
+    },
+    {
+      "id": "rule-seed-1",
+      "productId": "ngp-bb-santra",
+      "targetDropPercent": 25,
+      "targetPrice": 100,
+      "createdAt": "2026-11-26T05:54:28.246Z"
+    },
+    {
+      "id": "rule-seed-2",
+      "productId": "ngp-fm-fortune-oil",
+      "targetDropPercent": 25,
+      "targetPrice": 140,
+      "createdAt": "2026-11-26T06:09:28.246Z"
+    },
+    {
+      "id": "rule-seed-3",
+      "productId": "ngp-bb-haldiram-bhujia",
+      "targetDropPercent": 25,
+      "targetPrice": 220,
+      "createdAt": "2026-11-26T06:19:28.246Z"
+    },
+    {
+      "id": "rule-seed-4",
+      "productId": "ngp-fm-boat-airdopes",
+      "targetDropPercent": 40,
+      "targetPrice": 1350,
+      "createdAt": "2026-11-26T06:24:28.246Z"
+    }
+  ],
+  "settings": {
+    "alertThresholdPercent": 25,
+    "localityPincode": "441109",
+    "autoScanEnabled": true,
+    "scanIntervalMinutes": 15,
+    "location": {
+      "pincode": "441109",
+      "city": "Nagpur",
+      "locality": "Khapri",
+      "state": "Maharashtra",
+      "tier": "tier1",
+      "lat": 21.2801448,
+      "lng": 79.1021354,
+      "serviceablePlatforms": [
+        "bigbasket",
+        "flipkart-minutes",
+        "blinkit",
+        "zepto",
+        "swiggy-instamart",
+        "jiomart",
+        "amazon-fresh",
+        "dmart-ready"
+      ],
+      "hubSummaryByPlatform": {
+        "bigbasket": "Dharampeth, Sitabuldi, Trimurti Nagar, Manish Nagar, Sadar",
+        "flipkart-minutes": "Dharampeth, Sitabuldi, Trimurti Nagar, Manish Nagar, Sadar",
+        "blinkit": "Dharampeth, Sitabuldi, Trimurti Nagar, Manish Nagar, Sadar",
+        "zepto": "Dharampeth, Sitabuldi, Trimurti Nagar, Manish Nagar, Sadar",
+        "swiggy-instamart": "Dharampeth, Sitabuldi, Trimurti Nagar, Manish Nagar, Sadar",
+        "jiomart": "Dharampeth, Sitabuldi, Trimurti Nagar, Manish Nagar, Sadar",
+        "amazon-fresh": "Dharampeth, Sitabuldi, Trimurti Nagar, Manish Nagar, Sadar",
+        "dmart-ready": "Dharampeth, Sitabuldi, Trimurti Nagar, Manish Nagar, Sadar"
+      },
+      "etaByPlatform": {
+        "bigbasket": "18 mins",
+        "flipkart-minutes": "12 mins",
+        "blinkit": "12 mins",
+        "zepto": "14 mins",
+        "swiggy-instamart": "15 mins",
+        "jiomart": "30 mins",
+        "amazon-fresh": "2 hrs",
+        "dmart-ready": "Same day"
+      },
+      "detectionSource": "gps"
+    },
+    "strictVerifiedOnly": true,
+    "defaultAlertEmail": "shopper@example.com"
+  },
+  "lastScanAt": "2026-11-28T16:43:07.787Z",
+  "nextScanAt": "2026-11-28T16:53:44.385Z",
+  "scanCount": 18,
+  "monetization": {
+    "referrals": {
+      "bigbasket": {
+        "platformId": "bigbasket",
+        "referralCode": "",
+        "referralNote": "",
+        "referralBaseUrl": "",
+        "affiliateParamKey": "utm_source",
+        "affiliateParamValue": ""
+      },
+      "flipkart-minutes": {
+        "platformId": "flipkart-minutes",
+        "referralCode": "",
+        "referralNote": "Secret Deals Flipkart Affiliate Deeplink (manojbond)",
+        "referralBaseUrl": "",
+        "affiliateParamKey": "affid",
+        "affiliateParamValue": "manojbond"
+      },
+      "blinkit": {
+        "platformId": "blinkit",
+        "referralCode": "",
+        "referralNote": "",
+        "referralBaseUrl": "",
+        "affiliateParamKey": "utm_source",
+        "affiliateParamValue": ""
+      },
+      "zepto": {
+        "platformId": "zepto",
+        "referralCode": "",
+        "referralNote": "",
+        "referralBaseUrl": "",
+        "affiliateParamKey": "ref",
+        "affiliateParamValue": ""
+      },
+      "swiggy-instamart": {
+        "platformId": "swiggy-instamart",
+        "referralCode": "",
+        "referralNote": "",
+        "referralBaseUrl": "",
+        "affiliateParamKey": "utm_source",
+        "affiliateParamValue": ""
+      },
+      "jiomart": {
+        "platformId": "jiomart",
+        "referralCode": "",
+        "referralNote": "",
+        "referralBaseUrl": "",
+        "affiliateParamKey": "utm_source",
+        "affiliateParamValue": ""
+      },
+      "amazon-fresh": {
+        "platformId": "amazon-fresh",
+        "referralCode": "",
+        "referralNote": "Secret Deals Amazon India Associate (gja-21)",
+        "referralBaseUrl": "",
+        "affiliateParamKey": "tag",
+        "affiliateParamValue": "gja-21"
+      },
+      "dmart-ready": {
+        "platformId": "dmart-ready",
+        "referralCode": "",
+        "referralNote": "",
+        "referralBaseUrl": "",
+        "affiliateParamKey": "utm_source",
+        "affiliateParamValue": ""
+      }
+    },
+    "adsense": {
+      "publisherId": "ca-pub-6979541537429632",
+      "adsenseCustomerId": "717-424-3736",
+      "googleAdsCustomerId": "545-928-2071",
+      "adsEnabled": true,
+      "autoAdsEnabled": true,
+      "showPlaceholders": true,
+      "highCpcKeywords": [
+        "Best Cashback Credit Cards India",
+        "Instant Grocery EMI & UPI Cashback Offers",
+        "Online Shopping Insurance & Protection Plans",
+        "Smart Home & Personal Finance Deals Nagpur"
+      ],
+      "slots": [
+        {
+          "id": "slot-top-banner",
+          "name": "Top High-CPC Leaderboard",
+          "placement": "top_banner",
+          "slotId": "",
+          "format": "horizontal",
+          "enabled": true,
+          "cpcTopic": "Credit Cards, Cashback & Financial Offers"
+        },
+        {
+          "id": "slot-mid-feed-1",
+          "name": "In-Feed Shopping Deal Banner",
+          "placement": "mid_feed",
+          "slotId": "",
+          "format": "fluid",
+          "enabled": true,
+          "cpcTopic": "Electronics, Appliances & Bank Discount Offers"
+        },
+        {
+          "id": "slot-sidebar-sticky",
+          "name": "Sidebar High-Intent Square Ad",
+          "placement": "sidebar_unit",
+          "slotId": "",
+          "format": "rectangle",
+          "enabled": true,
+          "cpcTopic": "Instant Loans, UPI Rewards & Savings Accounts"
+        },
+        {
+          "id": "slot-product-drawer",
+          "name": "Product Detail High-Intent Ad",
+          "placement": "drawer_unit",
+          "slotId": "",
+          "format": "rectangle",
+          "enabled": true,
+          "cpcTopic": "Price Comparison, Credit Card Cashback & EMI"
+        },
+        {
+          "id": "slot-bottom-banner",
+          "name": "Footer Wide Revenue Banner",
+          "placement": "bottom_banner",
+          "slotId": "",
+          "format": "horizontal",
+          "enabled": true,
+          "cpcTopic": "Insurance, Investment & Online Shopping Cashback"
+        }
+      ]
+    },
+    "productCustomLinks": {},
+    "affiliateApis": [
+      {
+        "id": "aff-amazon-india-secretdeals",
+        "companyName": "Amazon Associates India (Creators API)",
+        "providerType": "amazon-creators",
+        "applicationName": "SecretDeals",
+        "applicationId": "gja-21.secretdeals",
+        "partnerTag": "gja-21",
+        "affiliateParamKey": "tag",
+        "apiVersion": "3.2",
+        "marketplace": "www.amazon.in",
+        "apiBaseUrl": "https://creatorsapi.amazon",
+        "oauthTokenUrl": "https://api.amazon.co.uk/auth/o2/token",
+        "affiliateLinkTemplate": "https://www.amazon.in/s?k={query}&tag={tag}",
+        "credentialIdEnvVar": "AMAZON_CREATORS_CREDENTIAL_ID",
+        "secretEnvVar": "AMAZON_CREATORS_API_SECRET",
+        "platformId": "amazon-fresh",
+        "notes": "Primary Amazon India affiliate link (gja-21) & Creators API v3.2 for Secret Deals. Add Flipkart, Cuelinks, EarnKaro, or other company APIs anytime.",
+        "active": true,
+        "isPrimaryFallback": true,
+        "createdAt": "2026-11-28T16:29:32.770Z",
+        "updatedAt": "2026-11-28T16:29:32.770Z"
+      },
+      {
+        "id": "aff-flipkart-india-manojbond",
+        "companyName": "Flipkart Affiliate India (Mobile + Web Deeplink)",
+        "providerType": "flipkart-affiliate",
+        "applicationName": "SecretDeals",
+        "applicationId": "manojbond",
+        "partnerTag": "manojbond",
+        "affiliateParamKey": "affid",
+        "apiVersion": "1.0",
+        "marketplace": "dl.flipkart.com/dl",
+        "apiBaseUrl": "https://affiliate-api.flipkart.net",
+        "oauthTokenUrl": "",
+        "affiliateLinkTemplate": "https://dl.flipkart.com/dl/search?q={query}&affid={tag}",
+        "credentialIdEnvVar": "AFFILIATE_FLIPKART_ID",
+        "secretEnvVar": "AFFILIATE_FLIPKART_TOKEN",
+        "platformId": "flipkart-minutes",
+        "notes": "Flipkart Affiliate Tracking ID (manojbond) using official dl.flipkart.com/dl/ mobile app + desktop website tracking deeplinks.",
+        "active": true,
+        "isPrimaryFallback": false,
+        "createdAt": "2026-11-28T16:29:32.770Z",
+        "updatedAt": "2026-11-28T16:29:32.770Z"
+      }
+    ]
+  },
+  "coupons": [
+    {
+      "id": "cpn-blinkit-sbivisa",
+      "code": "SBIVISADC10",
+      "title": "SBI Visa 10% Instant Discount",
+      "platformId": "blinkit",
+      "category": "Instant Electronics",
+      "discountType": "percent",
+      "discountValue": 10,
+      "minOrderValue": 999,
+      "maxDiscount": 119,
+      "paymentMethod": "Bank Card",
+      "description": "10% instant discount up to ₹119 on Blinkit electronics orders of ₹999+ with SBI Visa cards (e.g. ₹1,199 -> ₹1,080).",
+      "active": true,
+      "expiresAt": "2026-12-12T16:29:32.769Z"
+    },
+    {
+      "id": "cpn-blinkit-upi50",
+      "code": "BLINKUPI50",
+      "title": "Flat ₹50 Off on Blinkit UPI",
+      "platformId": "blinkit",
+      "category": "all",
+      "discountType": "flat",
+      "discountValue": 50,
+      "minOrderValue": 399,
+      "maxDiscount": 50,
+      "paymentMethod": "UPI",
+      "description": "Instant ₹50 off via UPI autopay/BHIM on Blinkit baskets above ₹399.",
+      "active": true,
+      "expiresAt": "2026-12-26T17:02:20.389Z"
+    },
+    {
+      "id": "cpn-flipkart-axis10",
+      "code": "FKAXIS10",
+      "title": "Flipkart Axis 10% Instant Off",
+      "platformId": "flipkart-minutes",
+      "category": "all",
+      "discountType": "percent",
+      "discountValue": 10,
+      "minOrderValue": 500,
+      "maxDiscount": 250,
+      "paymentMethod": "Bank Card",
+      "description": "10% instant bank discount up to ₹250 on Flipkart Minutes orders of ₹500+.",
+      "active": true,
+      "expiresAt": "2026-12-10T17:02:20.389Z"
+    },
+    {
+      "id": "cpn-flipkart-min30",
+      "code": "MINUTES30",
+      "title": "Flat ₹30 Off Quick Essentials",
+      "platformId": "flipkart-minutes",
+      "category": "Staples & Oils",
+      "discountType": "flat",
+      "discountValue": 30,
+      "minOrderValue": 85,
+      "maxDiscount": 30,
+      "paymentMethod": "Coupon Code",
+      "description": "Save flat ₹30 on grocery & staples orders above ₹85 on Flipkart Minutes.",
+      "active": true,
+      "expiresAt": "2026-12-26T17:02:20.389Z"
+    },
+    {
+      "id": "cpn-bigbasket-bbnow100",
+      "code": "BBNOW100",
+      "title": "Flat ₹100 Off BB Now Groceries",
+      "platformId": "bigbasket",
+      "category": "all",
+      "discountType": "flat",
+      "discountValue": 100,
+      "minOrderValue": 599,
+      "maxDiscount": 100,
+      "paymentMethod": "Coupon Code",
+      "description": "Apply BBNOW100 at checkout for ₹100 off on BigBasket baskets of ₹599+.",
+      "active": true,
+      "expiresAt": "2026-12-10T17:02:20.389Z"
+    },
+    {
+      "id": "cpn-zepto-super75",
+      "code": "ZEPTOSUPER75",
+      "title": "₹75 Instant Off on Zepto",
+      "platformId": "zepto",
+      "category": "all",
+      "discountType": "flat",
+      "discountValue": 75,
+      "minOrderValue": 499,
+      "maxDiscount": 75,
+      "paymentMethod": "Coupon Code",
+      "description": "Flat ₹75 off on Zepto cart value ₹499+ across snacks, dairy & electronics.",
+      "active": true,
+      "expiresAt": "2026-12-10T17:02:20.389Z"
+    },
+    {
+      "id": "cpn-instamart-hdfc10",
+      "code": "INSTAHDFC10",
+      "title": "HDFC 10% Off Instamart",
+      "platformId": "swiggy-instamart",
+      "category": "all",
+      "discountType": "percent",
+      "discountValue": 10,
+      "minOrderValue": 399,
+      "maxDiscount": 150,
+      "paymentMethod": "Bank Card",
+      "description": "10% instant savings up to ₹150 on Swiggy Instamart with Swiggy HDFC card.",
+      "active": true,
+      "expiresAt": "2026-12-26T17:02:20.389Z"
+    },
+    {
+      "id": "cpn-jiomart-upi60",
+      "code": "JIOUPI60",
+      "title": "Flat ₹60 Off JioMart UPI",
+      "platformId": "jiomart",
+      "category": "all",
+      "discountType": "flat",
+      "discountValue": 60,
+      "minOrderValue": 499,
+      "maxDiscount": 60,
+      "paymentMethod": "UPI",
+      "description": "Instant ₹60 cashback/discount on JioMart orders of ₹499+ via JioPay/UPI.",
+      "active": true,
+      "expiresAt": "2026-12-26T17:02:20.389Z"
+    },
+    {
+      "id": "cpn-amazon-icici5",
+      "code": "APAYICICI5",
+      "title": "5% Unlimited Amazon Pay Back",
+      "platformId": "amazon-fresh",
+      "category": "all",
+      "discountType": "percent",
+      "discountValue": 5,
+      "minOrderValue": 199,
+      "maxDiscount": 500,
+      "paymentMethod": "Bank Card",
+      "description": "5% instant cashback for Prime members using Amazon Pay ICICI credit card.",
+      "active": true,
+      "expiresAt": "2026-12-26T17:02:20.389Z"
+    },
+    {
+      "id": "cpn-dmart-value50",
+      "code": "DMART50",
+      "title": "Flat ₹50 Off DMart Staples",
+      "platformId": "dmart-ready",
+      "category": "Staples & Oils",
+      "discountType": "flat",
+      "discountValue": 50,
+      "minOrderValue": 499,
+      "maxDiscount": 50,
+      "paymentMethod": "Coupon Code",
+      "description": "Extra ₹50 savings on DMart Ready bulk staples and cooking oils above ₹499.",
+      "active": true,
+      "expiresAt": "2026-12-26T17:02:20.389Z"
+    }
+  ]
+}

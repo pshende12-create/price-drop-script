@@ -1,0 +1,6 @@
+{
+  "name": "OrangeDrop — Nagpur Price Drop Tracker",
+  "description": "Real-time 15-minute price drop scanner, cross-store comparison, and 25%+ discount alerts across Indian instant & online shopping apps with live location serviceability detection.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
